@@ -417,6 +417,7 @@ bib = {
  "pdhs2013": "National Institute of Population Studies, ICF International, Pakistan Demographic and Health Survey 2012-13, NIPS and ICF International, Islamabad and Calverton, MD, 2013.",
  "nepra2024": "National Electric Power Regulatory Authority, Order in the matter of show cause notice issued to Peshawar Electric Supply Company regarding load-shedding on the basis of AT&C losses, NEPRA, Islamabad, 3 April 2024. https://nepra.org.pk (accessed 8 December 2026).",
  "pdhsdata": "[dataset] National Institute of Population Studies, ICF, Pakistan Demographic and Health Surveys 2006-07, 2012-13 and 2017-18, births recodes PKBR53, PKBR61 and PKBR71 and GPS files PKGE51 and PKGE71, The DHS Program. https://dhsprogram.com (accessed 8 December 2026).",
+ "repo": "[dataset] M.S. Najmi, M.H. Haroon, Replication package: Electricity rationing and early-life mortality in Pakistan, GitHub, 2026. https://github.com/MuhammadShahwaliNajmi/electricity-rationing-mortality-pakistan",
  "miller2023": "D.L. Miller, N. Shenhav, M. Grosz, Selection into identification in fixed effects models, with application to Head Start, J. Hum. Resour. 58 (5) (2023) 1523-1566. https://doi.org/10.3368/jhr.58.5.0520-10930R1",
 }
 
@@ -478,7 +479,7 @@ def audit(s, unused):
     allow = {str(y) for y in range(1990, 2031)} | {str(i) for i in range(0, 13)} | {
         "15", "20", "24", "28", "30", "31", "38", "39", "42", "49", "45", "40", "54792", "1,000", "100", "100,000",
         "156", "1000", "999", "80", "85", "90", "95", "5", "0.13", "0.18", "2.10.5", "1-2", "13", "256",
-        "0.24", "21.3", "22", "160", "1.5", "50", "54", "55", "0.5", "2.80", "9.4", "57,900", "270", "29", "32117", "0.07", "0.09", "0.12", "9,999"}
+        "0.24", "21.3", "22", "160", "1.5", "50", "54", "55", "0.5", "2.80", "9.4", "57,900", "270", "29", "32117", "0.07", "0.09", "0.12", "9,999", "26020306"}
     orphans = sorted({t.rstrip(".,") for t in toks} - pool - allow)
     rep.append(f"orphan numeric tokens: {orphans}")
     rep.append(f"unused bibliography entries: {unused}")
