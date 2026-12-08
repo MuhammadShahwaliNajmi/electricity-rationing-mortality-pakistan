@@ -1,0 +1,19 @@
+key,what,value,source
+heat40_c3,"Design B revised c3, threshold 40C",0.0022,27_heat_revised.do
+heat40_se,SE,0.0128,27_heat_revised.do
+heat40_p,p,0.866,27_heat_revised.do
+heat40_N,N,"322,720",27_heat_revised.do
+heat40_10x20,Effect of 10 hot days at 20 pp shortfall,0.4,27_heat_revised.do
+heat40_10x20lo,CI low,-4.6,27_heat_revised.do
+heat40_10x20hi,CI high,5.5,27_heat_revised.do
+heat38_c3,"Design B revised c3, threshold 38C",0.0028,27_heat_revised.do
+heat38_se,SE,0.0110,27_heat_revised.do
+heat38_p,p,0.797,27_heat_revised.do
+heat38_N,N,"322,720",27_heat_revised.do
+heat38_10x20,Effect of 10 hot days at 20 pp shortfall,0.6,27_heat_revised.do
+heat38_10x20lo,CI low,-3.8,27_heat_revised.do
+heat38_10x20hi,CI high,4.9,27_heat_revised.do
+heat_mean,Mean hot days (40C) in first 30 days,5.78,27_heat_revised.do
+heat_sd,SD hot days,9.88,27_heat_revised.do
+holm_min,"Holm-adjusted p, smaller test",1.000,27_heat_revised.do
+holm_max,"Holm-adjusted p, larger test",1.000,27_heat_revised.do

@@ -1,0 +1,157 @@
+province,district_name,dist_h
+Balochistan,Awaran,Awaran
+Balochistan,Barkhan,Barkhan
+Balochistan,Chagai,Chagai
+Balochistan,Chaghi,Chagai
+Balochistan,Dera Bugti,Dera Bugti
+Balochistan,Gawader,Gwadar
+Balochistan,Gwadar,Gwadar
+Balochistan,Harnai,Harnai
+Balochistan,Jafarabad,Jaffarabad
+Balochistan,Jaffarabad,Jaffarabad
+Balochistan,Sohbatpur,Jaffarabad
+Balochistan,Jhal Magsi,Jhal Magsi
+Balochistan,Bolan,Kachhi
+Balochistan,Kachhi (Bolan),Kachhi
+Balochistan,Kalat,Kalat
+Balochistan,Kech,Kech
+Balochistan,Kech (Turbat),Kech
+Balochistan,Kharan,Kharan
+Balochistan,Khuzdar,Khuzdar
+Balochistan,Killa Abdullah,Killa Abdullah
+Balochistan,Qilla Abdullah,Killa Abdullah
+Balochistan,Killa Saifullah,Killa Saifullah
+Balochistan,Qilla Saifullah,Killa Saifullah
+Balochistan,Kohlu,Kohlu
+Balochistan,Lasbela,Lasbela
+Balochistan,Loralai,Loralai
+Balochistan,Mastung,Mastung
+Balochistan,Musakhail,Musakhel
+Balochistan,Musakhel,Musakhel
+Balochistan,Naseerabad,Nasirabad
+Balochistan,Nasirabad,Nasirabad
+Balochistan,Noshki,Nushki
+Balochistan,Nushki,Nushki
+Balochistan,Panjgoor,Panjgur
+Balochistan,Panjgur,Panjgur
+Balochistan,Pishin,Pishin
+Balochistan,Quetta,Quetta
+Balochistan,Quetta Chilton Town,Quetta
+Balochistan,Quetta Zarghoon Town,Quetta
+Balochistan,Sheerani,Sherani
+Balochistan,Sherani,Sherani
+Balochistan,Lehri,Sibi
+Balochistan,Sibbi,Sibi
+Balochistan,Sibi,Sibi
+Balochistan,Washuk,Washuk
+Balochistan,Zhob,Zhob
+Balochistan,Ziarat,Ziarat
+KP,Abbotabad,Abbottabad
+KP,Abbottabad,Abbottabad
+KP,Bajor,Bajaur
+KP,Bannu,Bannu
+KP,Batagram,Batagram
+KP,Buner,Buner
+KP,Charsadda,Charsadda
+KP,Chitral,Chitral
+KP,D. I. Khan,Dera Ismail Khan
+KP,Dera Ismail Khan,Dera Ismail Khan
+KP,Hangu,Hangu
+KP,Hari Pur,Haripur
+KP,Haripur,Haripur
+KP,Karak,Karak
+KP,Khyber,Khyber
+KP,Kohat,Kohat
+KP,Kohistan,Kohistan
+KP,Kuram,Kurram
+KP,Laki Marwat,Lakki Marwat
+KP,Lakki Marwat,Lakki Marwat
+KP,Lower Dir,Lower Dir
+KP,Malakand,Malakand
+KP,Malakand Protected Area,Malakand
+KP,Mansehra,Mansehra
+KP,Mardan,Mardan
+KP,Mohmind,Mohmand
+KP,North Waziristan,North Waziristan
+KP,Nowshehra,Nowshera
+KP,Nowshera,Nowshera
+KP,Orakzai,Orakzai
+KP,Peshawar,Peshawar
+KP,Shangla,Shangla
+KP,South Waziristan,South Waziristan
+KP,Swabi,Swabi
+KP,Swat,Swat
+KP,Tank,Tank
+KP,Tor Ghar,Tor Ghar
+KP,Torghar,Tor Ghar
+KP,Upper Dir,Upper Dir
+Punjab,Attock,Attock
+Punjab,B. Nagar,Bahawalnagar
+Punjab,Bahawalnagar,Bahawalnagar
+Punjab,Bahawalpur,Bahawalpur
+Punjab,Bhakkar,Bhakkar
+Punjab,Chakwal,Chakwal
+Punjab,Chiniot,Chiniot
+Punjab,Dg Khan,Dera Ghazi Khan
+Punjab,Faisalabad,Faisalabad
+Punjab,Gujranwala,Gujranwala
+Punjab,Gujrat,Gujrat
+Punjab,Hafizabad,Hafizabad
+Punjab,Jhang,Jhang
+Punjab,Jhelum,Jhelum
+Punjab,Kasur,Kasur
+Punjab,Khanewal,Khanewal
+Punjab,Khushab,Khushab
+Punjab,Lahore,Lahore
+Punjab,Layyah,Layyah
+Punjab,Lodhran,Lodhran
+Punjab,M. Bahaudin,Mandi Bahauddin
+Punjab,Mandi Bahauddin,Mandi Bahauddin
+Punjab,Mianwali,Mianwali
+Punjab,Multan,Multan
+Punjab,M. Garh,Muzaffargarh
+Punjab,Muzaffargarh,Muzaffargarh
+Punjab,N. Sahib,Nankana Sahib
+Punjab,Nankana Sahib,Nankana Sahib
+Punjab,Narowal,Narowal
+Punjab,Okara,Okara
+Punjab,Pakpattan,Pakpattan
+Punjab,Ry Khan,Rahim Yar Khan
+Punjab,Rajanpur,Rajanpur
+Punjab,Rawalpindi,Rawalpindi
+Punjab,Sahiwal,Sahiwal
+Punjab,Sargodha,Sargodha
+Punjab,Sheikhupura,Sheikhupura
+Punjab,Sialkot,Sialkot
+Punjab,Tt Singh,Toba Tek Singh
+Punjab,Vehari,Vehari
+Sindh,Badin,Badin
+Sindh,Dadu,Dadu
+Sindh,Ghotki,Ghotki
+Sindh,Hyderabad,Hyderabad
+Sindh,Jacobabad,Jacobabad
+Sindh,Jamshoro,Jamshoro
+Sindh,Shahdad Kot,Kambar Shahdad Kot
+Sindh,Karachi Central,Karachi Central
+Sindh,Karachi East,Karachi East
+Sindh,Karachi Korangi,Karachi East
+Sindh,Karachi Malir,Karachi Malir
+Sindh,Karachi South,Karachi South
+Sindh,Karachi West,Karachi West
+Sindh,Kashmore,Kashmore
+Sindh,Khairpur,Khairpur
+Sindh,Larkana,Larkana
+Sindh,Matiari,Matiari
+Sindh,Mirpur Khas,Mirpur Khas
+Sindh,Naushahro Feroze,Naushahro Feroze
+Sindh,Sanghar,Sanghar
+Sindh,Shaheed Benazirabad,Shaheed Benazirabad
+Sindh,Shikarpur,Shikarpur
+Sindh,Sujawal,Sujawal
+Sindh,Sukkur,Sukkur
+Sindh,Tando Allahyar,Tando Allahyar
+Sindh,Tando Muhammad Khan,Tando Muhammad Khan
+Sindh,Tando Muhmmad Khan,Tando Muhammad Khan
+Sindh,Tharparkar,Tharparkar
+Sindh,Thatta,Thatta
+Sindh,Umer Kot,Umer Kot

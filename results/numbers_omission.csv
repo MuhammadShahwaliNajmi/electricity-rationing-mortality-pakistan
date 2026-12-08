@@ -1,0 +1,23 @@
+key,what,value,source
+om_mics_0_pre,"mics neonatal per 1,000, elec=0, pre",42.9,45
+om_mics_0_pre_n,births,"5,497",45
+om_mics_0_cri,"mics neonatal per 1,000, elec=0, cri",34.3,45
+om_mics_0_cri_n,births,"17,575",45
+om_mics_1_pre,"mics neonatal per 1,000, elec=1, pre",33.0,45
+om_mics_1_pre_n,births,"77,030",45
+om_mics_1_cri,"mics neonatal per 1,000, elec=1, cri",30.6,45
+om_mics_1_cri_n,births,"181,693",45
+om_mics_did,"mics crude DiD, electricity x crisis",6.3,45
+om_pdhs_0_pre,"pdhs neonatal per 1,000, elec=0, pre",35.6,45
+om_pdhs_0_pre_n,births,872,45
+om_pdhs_0_cri,"pdhs neonatal per 1,000, elec=0, cri",39.3,45
+om_pdhs_0_cri_n,births,"1,830",45
+om_pdhs_1_pre,"pdhs neonatal per 1,000, elec=1, pre",37.1,45
+om_pdhs_1_pre_n,births,"8,846",45
+om_pdhs_1_cri,"pdhs neonatal per 1,000, elec=1, cri",36.8,45
+om_pdhs_1_cri_n,births,"15,483",45
+om_pdhs_did,"pdhs crude DiD, electricity x crisis",-4.1,45
+om_ratio_0_pre,"MICS / PDHS neonatal rate, elec=0, pre",1.21,45
+om_ratio_0_cri,"MICS / PDHS neonatal rate, elec=0, cri",0.87,45
+om_ratio_1_pre,"MICS / PDHS neonatal rate, elec=1, pre",0.89,45
+om_ratio_1_cri,"MICS / PDHS neonatal rate, elec=1, cri",0.83,45

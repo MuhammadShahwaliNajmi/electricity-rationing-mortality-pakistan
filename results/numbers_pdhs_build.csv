@@ -1,0 +1,19 @@
+key,what,value,source
+pd_gps06_matched,PDHS 2006-07 births with a GPS district (%),97.4,43_pdhs_build.py
+pd_gps17_agree,PDHS 2017-18: name and GPS district agree (% of births with both),95.7,43_pdhs_build.py
+pd_name17_matched,PDHS 2017-18 births with a district (%),76.1,43_pdhs_build.py
+pd_code12_common,2012-13 district codes also present in 2017-18,116,43_pdhs_build.py
+pd_code12_r_el,"Correlation of district electrification, 2012-13 vs 2017-18 codes",0.21,43_pdhs_build.py
+pd_code12_r_ur,"Correlation of district urban share, 2012-13 vs 2017-18 codes",0.23,43_pdhs_build.py
+pd_code12_used,2012-13 codes mapped with the 2017-18 labels (1 = yes),0,43_pdhs_build.py
+pd_n_2006,"Births 1997-2018, PDHS 2006-07","18,872",43_pdhs_build.py
+pd_grid_2006,"Share with electricity at interview (%), PDHS 2006-07",88.9,43_pdhs_build.py
+pd_nmr_2006,"Neonatal deaths per 1,000, PDHS 2006-07",47.3,43_pdhs_build.py
+pd_n_2012,"Births 1997-2018, PDHS 2012-13","36,255",43_pdhs_build.py
+pd_grid_2012,"Share with electricity at interview (%), PDHS 2012-13",93.6,43_pdhs_build.py
+pd_nmr_2012,"Neonatal deaths per 1,000, PDHS 2012-13",49.0,43_pdhs_build.py
+pd_n_2017,"Births 1997-2018, PDHS 2017-18","45,428",43_pdhs_build.py
+pd_grid_2017,"Share with electricity at interview (%), PDHS 2017-18",91.8,43_pdhs_build.py
+pd_nmr_2017,"Neonatal deaths per 1,000, PDHS 2017-18",37.1,43_pdhs_build.py
+pd_n_all,PDHS births 1997-2018,"100,555",43_pdhs_build.py
+pd_districts,PDHS harmonized districts,126,43_pdhs_build.py

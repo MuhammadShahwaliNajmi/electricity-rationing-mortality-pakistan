@@ -1,0 +1,12 @@
+key,what,value,source
+en_ref,Pre-crisis mean domestic kWh per consumer 1999-00 to 2005-06,"1,957",38_energy_series.py
+en_2006,Domestic kWh per consumer 2006-07,"2,020",38_energy_series.py
+en_2012,Domestic kWh per consumer 2012-13,"1,621",38_energy_series.py
+en_2017,Domestic kWh per consumer 2017-18,"1,990",38_energy_series.py
+en_gap2012,Energy gap 2012-13 (%),17.2,38_energy_series.py
+en_gap2017,Energy gap 2017-18 (%),-1.7,38_energy_series.py
+vil_2004,"Villages electrified, cumulative, 2004-05","87,129",38_energy_series.py
+vil_2017,"Villages electrified, cumulative, 2017-18","225,333",38_energy_series.py
+tar_2004,Domestic tariff 2004-05 (Rs/kWh),3.40,38_energy_series.py
+tar_2013,Domestic tariff 2013-14 (Rs/kWh),9.48,38_energy_series.py
+tar_real,Real change in domestic tariff 2004-05 to 2013-14 (%),10,38_energy_series.py

@@ -1,0 +1,5 @@
+key,what,value,source
+hp_c3,PAP specification c3 (40 C),-0.0041 (0.0096),24_heat_births.log via 41_parse_heat_pap.py
+hp_p,p,0.669,24_heat_births.log via 41_parse_heat_pap.py
+hp_kar,"PAP specification, Karachi excluded",-0.0042 (0.0096),24_heat_births.log via 41_parse_heat_pap.py
+hp_noel,"PAP specification, no-electricity placebo",0.0021 (0.0120),24_heat_births.log via 41_parse_heat_pap.py

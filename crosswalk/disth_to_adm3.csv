@@ -1,0 +1,139 @@
+province,dist_h,adm3_name,adm3_pcode
+Balochistan,Awaran,Awaran,PAK.001.001.001
+Balochistan,Barkhan,Barkhan,PAK.001.008.001
+Balochistan,Chagai,Chagai,PAK.001.005.001
+Balochistan,Dera Bugti,Dera Bugti,PAK.001.006.001
+Balochistan,Gwadar,Gwadar,PAK.001.002.001
+Balochistan,Harnai,Harnai,PAK.001.006.002
+Balochistan,Jaffarabad,Jaffarabad,PAK.001.003.001
+Balochistan,Jaffarabad,Sohbatpur,PAK.001.003.005
+Balochistan,Jaffarabad,Usta Mohammad,PAK.001.003.006
+Balochistan,Jhal Magsi,Jhal Magsi,PAK.001.003.002
+Balochistan,Kachhi,Kachhi,PAK.001.003.003
+Balochistan,Kalat,Kalat,PAK.001.001.002
+Balochistan,Kalat,Surab,PAK.001.001.007
+Balochistan,Kech,Kech,PAK.001.002.002
+Balochistan,Kharan,Kharan,PAK.001.005.002
+Balochistan,Khuzdar,Khuzdar,PAK.001.001.003
+Balochistan,Killa Abdullah,Killa Abdullah,PAK.001.004.001
+Balochistan,Killa Abdullah,Chaman,PAK.001.004.004
+Balochistan,Killa Saifullah,Killa Saifullah,PAK.001.007.001
+Balochistan,Kohlu,Kohlu,PAK.001.006.003
+Balochistan,Lasbela,Lasbela,PAK.001.001.004
+Balochistan,Lasbela,Hub,PAK.001.001.005
+Balochistan,Sibi,Sibi,PAK.001.006.004
+Balochistan,Loralai,Loralai,PAK.001.008.002
+Balochistan,Loralai,Duki,PAK.001.008.004
+Balochistan,Mastung,Mastung,PAK.001.001.006
+Balochistan,Musakhel,Musakhel,PAK.001.008.003
+Balochistan,Nasirabad,Nasirabad,PAK.001.003.004
+Balochistan,Nushki,Nushki,PAK.001.005.003
+Balochistan,Panjgur,Panjgur,PAK.001.002.003
+Balochistan,Pishin,Pishin,PAK.001.004.002
+Balochistan,Quetta,Quetta,PAK.001.004.003
+Balochistan,Sherani,Sherani,PAK.001.007.002
+Balochistan,Washuk,Washuk,PAK.001.005.004
+Balochistan,Zhob,Zhob,PAK.001.007.003
+Balochistan,Ziarat,Ziarat,PAK.001.006.005
+KP,Abbottabad,Abbottabad,PAK.003.003.001
+KP,Bannu,Bannu,PAK.003.001.001
+KP,Batagram,Batagram,PAK.003.003.002
+KP,Buner,Buner,PAK.003.005.002
+KP,Charsadda,Charsadda,PAK.003.007.001
+KP,Chitral,Chitral Lower,PAK.003.005.003
+KP,Chitral,Chitral Upper,PAK.003.005.004
+KP,Dera Ismail Khan,D. I. Khan,PAK.003.002.001
+KP,Hangu,Hangu,PAK.003.004.001
+KP,Haripur,Haripur,PAK.003.003.003
+KP,Karak,Karak,PAK.003.004.002
+KP,Kohat,Kohat,PAK.003.004.003
+KP,Kohistan,Kohistan Lower,PAK.003.003.004
+KP,Kohistan,Kohistan Upper,PAK.003.003.005
+KP,Kohistan,Kolai Palas Kohistan,PAK.003.003.006
+KP,Lakki Marwat,Lakki Marwat,PAK.003.001.002
+KP,Lower Dir,Dir Lower,PAK.003.005.005
+KP,Malakand,Malakand,PAK.003.005.006
+KP,Mansehra,Mansehra,PAK.003.003.007
+KP,Mardan,Mardan,PAK.003.006.001
+KP,Nowshera,Nowshera,PAK.003.007.004
+KP,Peshawar,Peshawar,PAK.003.007.005
+KP,Shangla,Shangla,PAK.003.005.007
+KP,Swabi,Swabi,PAK.003.006.002
+KP,Swat,Swat,PAK.003.005.008
+KP,Tank,Tank,PAK.003.002.003
+KP,Tor Ghar,Tor Ghar,PAK.003.003.008
+KP,Upper Dir,Dir Upper,PAK.003.005.009
+KP,Bajaur,Bajaur,PAK.003.005.001
+KP,Khyber,Khyber,PAK.003.007.002
+KP,Kurram,Kurram,PAK.003.004.004
+KP,Mohmand,Mohmand,PAK.003.007.003
+KP,North Waziristan,North Waziristan,PAK.003.001.003
+KP,Orakzai,Orakzai,PAK.003.004.005
+KP,South Waziristan,South Waziristan Lower,PAK.003.002.002
+KP,South Waziristan,South Waziristan Upper,PAK.003.002.004
+Sindh,Badin,Badin,PAK.005.001.001
+Sindh,Dadu,Dadu,PAK.005.002.001
+Sindh,Ghotki,Ghotki,PAK.005.007.001
+Sindh,Hyderabad,Hyderabad,PAK.005.002.002
+Sindh,Jacobabad,Jacobabad,PAK.005.004.001
+Sindh,Jamshoro,Jamshoro,PAK.005.002.003
+Sindh,Kambar Shahdad Kot,Kambar Shahdad Kot,PAK.005.004.002
+Sindh,Karachi Central,Central Karachi,PAK.005.003.001
+Sindh,Karachi East,East Karachi,PAK.005.003.002
+Sindh,Karachi East,Korangi Karachi,PAK.005.003.003
+Sindh,Karachi South,South Karachi,PAK.005.003.005
+Sindh,Karachi West,West Karachi,PAK.005.003.006
+Sindh,Kashmore,Kashmore,PAK.005.004.003
+Sindh,Khairpur,Khairpur,PAK.005.007.002
+Sindh,Larkana,Larkana,PAK.005.004.004
+Sindh,Karachi Malir,Malir Karachi,PAK.005.003.004
+Sindh,Matiari,Matiari,PAK.005.002.004
+Sindh,Mirpur Khas,Mirpur Khas,PAK.005.005.001
+Sindh,Naushahro Feroze,Naushahro Feroze,PAK.005.006.001
+Sindh,Sanghar,Sanghar,PAK.005.006.002
+Sindh,Shaheed Benazirabad,Shaheed Benazir Abad,PAK.005.006.003
+Sindh,Shikarpur,Shikarpur,PAK.005.004.005
+Sindh,Sujawal,Sujawal,PAK.005.001.002
+Sindh,Sukkur,Sukkur,PAK.005.007.003
+Sindh,Tando Allahyar,Tando Allahyar,PAK.005.002.005
+Sindh,Tando Muhammad Khan,Tando Muhammad Khan,PAK.005.002.006
+Sindh,Tharparkar,Tharparkar,PAK.005.005.002
+Sindh,Thatta,Thatta,PAK.005.001.003
+Sindh,Umer Kot,Umer Kot,PAK.005.005.003
+Punjab,Bahawalpur,Bahawalpur,PAK.004.001.002
+Punjab,Bahawalnagar,Bahawalnagar,PAK.004.001.001
+Punjab,Rahim Yar Khan,Rahim Yar Khan,PAK.004.001.003
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,PAK.004.002.001
+Punjab,Layyah,Layyah,PAK.004.002.002
+Punjab,Muzaffargarh,Muzaffargarh,PAK.004.002.003
+Punjab,Rajanpur,Rajanpur,PAK.004.002.004
+Punjab,Faisalabad,Faisalabad,PAK.004.003.002
+Punjab,Chiniot,Chiniot,PAK.004.003.001
+Punjab,Jhang,Jhang,PAK.004.003.003
+Punjab,Toba Tek Singh,Toba Tek Singh,PAK.004.003.004
+Punjab,Gujranwala,Gujranwala,PAK.004.004.001
+Punjab,Gujrat,Gujrat,PAK.004.004.002
+Punjab,Hafizabad,Hafizabad,PAK.004.004.003
+Punjab,Mandi Bahauddin,Mandi Bahauddin,PAK.004.004.004
+Punjab,Narowal,Narowal,PAK.004.004.005
+Punjab,Sialkot,Sialkot,PAK.004.004.006
+Punjab,Lahore,Lahore,PAK.004.005.002
+Punjab,Kasur,Kasur,PAK.004.005.001
+Punjab,Nankana Sahib,Nankana Sahib,PAK.004.005.003
+Punjab,Sheikhupura,Sheikhupura,PAK.004.005.004
+Punjab,Rawalpindi,Rawalpindi,PAK.004.007.004
+Punjab,Rawalpindi,Murree,PAK.004.007.005
+Punjab,Attock,Attock,PAK.004.007.001
+Punjab,Chakwal,Chakwal,PAK.004.007.002
+Punjab,Jhelum,Jhelum,PAK.004.007.003
+Punjab,Sahiwal,Sahiwal,PAK.004.008.003
+Punjab,Okara,Okara,PAK.004.008.001
+Punjab,Pakpattan,Pakpattan,PAK.004.008.002
+Punjab,Multan,Multan,PAK.004.006.003
+Punjab,Khanewal,Khanewal,PAK.004.006.001
+Punjab,Lodhran,Lodhran,PAK.004.006.002
+Punjab,Vehari,Vehari,PAK.004.006.004
+Punjab,Sargodha,Sargodha,PAK.004.009.004
+Punjab,Bhakkar,Bhakkar,PAK.004.009.001
+Punjab,Khushab,Khushab,PAK.004.009.002
+Punjab,Mianwali,Mianwali,PAK.004.009.003

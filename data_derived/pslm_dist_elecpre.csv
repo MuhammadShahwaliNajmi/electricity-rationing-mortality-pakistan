@@ -1,0 +1,288 @@
+prov_dist,elec_pre
+punjab|islamabad,
+,
+punjab|attock,0.8629209487722141
+punjab|rawalpindi,0.9271705314924504
+punjab|jehlam,0.9661795473957115
+punjab|chakwal,0.9384084555374668
+punjab|sarghodha,0.9397755746211544
+punjab|bhakkar,0.831796118862051
+punjab|khushab,0.8257758116456803
+punjab|mianwali,0.8361895190964201
+punjab|faisalabad,0.9610923870697416
+punjab|jhang,0.7103477703808456
+punjab|t.t.singhl,0.948242910707243
+punjab|gujranwala,0.9866853160184468
+punjab|gujrat,0.9781906639326408
+punjab|sialkot,0.9935685913570674
+punjab|hafiza abad,0.9352117085208862
+punjab|mandi bahauddin,0.9700703415494424
+punjab|narowal,0.9834307402441792
+punjab|lahore,0.9637035515300408
+punjab|kasur,0.9498515562116558
+punjab|okara,0.8253687636732553
+punjab|sheilupura,0.9559776126241925
+punjab|vehari,0.8021524386243036
+punjab|sahiwal,0.8615163910590453
+punjab|multan,0.8162222741377282
+punjab|khanewal,0.7685280546440687
+punjab|pakpattan,0.7680460260123345
+punjab|lodhran,0.6588162470113128
+punjab|d.g.khan,0.696272146592288
+punjab|rajanpur,0.6626879178679611
+punjab|leiah,0.6004196604337378
+punjab|muzaffargarh,0.5878499066302301
+punjab|bahawalpur,0.6614662735304273
+punjab|bahawalnagar,0.7781015960100768
+punjab|r.y.khan,0.7461142061558387
+sindh|khairpur,0.8119330858621202
+sindh|sukkur,0.9337907018756963
+sindh|nawab shah,0.8831854489170184
+sindh|nehero feroz,0.8885914134897691
+sindh|ghotki,0.8975540300265122
+sindh|jacobabad,0.8575755768994903
+sindh|shikarpur,0.9137714278378566
+sindh|larkana,0.9021118871952004
+sindh|dadu,0.762372051312648
+sindh|hyderabad,0.8777932586093058
+sindh|badin,0.5018002597052292
+sindh|thatta,0.4150245744248099
+sindh|sanghar,0.7472692728506255
+sindh|mirpur kha,0.633438191543145
+sindh|thaeparkar,0.210337952845356
+sindh|district of karachi,0.9468262717765576
+nwfp|swat,0.8778653169045584
+nwfp|upper dir,0.8561934225568388
+nwfp|lower dir,0.9067812111498263
+nwfp|chitral,0.8458618342479852
+nwfp|shangla,0.7461763301823364
+nwfp|malakand,0.9499525720584968
+nwfp|bonair,0.6771078069799554
+nwfp|peshawar,0.9830803409197922
+nwfp|charsada,0.955182925259744
+nwfp|nowshera,0.9797176169500796
+nwfp|kohat,0.8822805542519543
+nwfp|kark,0.9124969534054423
+nwfp|hangu,0.9252773379340404
+nwfp|d.i.khan,0.9495590080543566
+nwfp|tank,0.9686843537587908
+nwfp|mansehra,0.6743457185531896
+nwfp|abbotabad,0.8868393747919702
+nwfp|batgram,0.7396348756659115
+nwfp|kohistan,0.437633307410505
+nwfp|haripur,0.9308501946238226
+nwfp|bannu,0.9976675916897304
+nwfp|lakki marwat,0.9805655905632494
+nwfp|mardan,0.9832930735836984
+nwfp|swabi,0.9368606761513154
+balochistan|quetta,0.95741896079987
+balochistan|peshin,0.8183785932030826
+balochistan|qilla abdullah,0.7736260182163335
+balochistan|chaghi,0.3157468500917668
+balochistan|sibbi,0.5264801616266266
+balochistan|ziarat,0.5849701695715865
+balochistan|dera bughti,0.6657898833370537
+balochistan|kalat,0.4868639890880583
+balochistan|mastung,0.8069308709191779
+balochistan|khuzdar,0.4959639462884692
+balochistan|awaran,0.0821413361190191
+balochistan|kharan,0.2815086424639106
+balochistan|lasbilla,0.4771515373044384
+balochistan|ketch/turbat,0.3132849460980073
+balochistan|gwadar,0.5583304562932215
+balochistan|punjgur,0.2631087130298686
+balochistan|zhob,0.3786550275437952
+balochistan|lorali,0.6450462257135504
+balochistan|barkhan,0.5808224041131153
+balochistan|musa khel,0.0597288231315462
+balochistan|qillah siafullah,0.3320297540311281
+balochistan|nasirabad,0.6337237801574895
+balochistan|jaferabad,0.8939192466405458
+balochistan|jhal magsi,0.3478661949261311
+balochistan|bolan /karachi,0.7937536805622774
+punjab|rahimyar khan,0.7461142061558387
+sindh|karachi,0.9468262717765576
+balochistan|kohlu,0.0734437504790743
+punjab|jehlum,0.9661795473957115
+punjab|sargodha,0.9397755746211544
+punjab|bhakhar,0.831796118862051
+punjab|t.t.singh,0.948242910707243
+punjab|hafizabad,0.9352117085208862
+punjab|mandi bahuddin,0.9700703415494424
+punjab|sheikupura,0.9559776126241925
+punjab|nankana sahib,0.9559776126241925
+punjab|layyah,0.6004196604337378
+punjab|muzaffar garh,0.5878499066302301
+punjab|rahimyar khan',0.7461142061558387
+sindh|nawabshah,0.8831854489170184
+sindh|nowshero feroze,0.8885914134897691
+sindh|jaccobabad,0.8575755768994903
+sindh|kashmore,0.8575755768994903
+sindh|shahdadkot,0.9021118871952004
+sindh|jamshoro,0.762372051312648
+sindh|maitari,0.8777932586093058
+sindh|tando allah yar,0.8777932586093058
+sindh|tando muda khan,0.8777932586093058
+sindh|mir pur khas,0.633438191543145
+sindh|tharparkar,0.210337952845356
+nwfp|karak,0.9124969534054423
+nwfp|manshera,0.6743457185531896
+nwfp|abbottabad,0.8868393747919702
+nwfp|batagram,0.7396348756659115
+balochistan|pashin,0.8183785932030826
+balochistan|qillah abdullah,0.7736260182163335
+balochistan|chagi,0.3157468500917668
+balochistan|nushki,0.3157468500917668
+balochistan|dera bugti,0.6657898833370537
+balochistan|washuk,0.2815086424639106
+balochistan|panjgur,0.2631087130298686
+balochistan|musakhel,0.0597288231315462
+balochistan|qillah saifuallh,0.3320297540311281
+balochistan|jafarabad,0.8939192466405458
+balochistan|bolan/kacchi,0.7937536805622774
+punjab|chiniot,0.7103477703808456
+sindh|umer kot,0.633438191543145
+khyber pakhtunkhwa|swat,0.8778653169045584
+khyber pakhtunkhwa|upper dir,0.8561934225568388
+khyber pakhtunkhwa|lower dir,0.9067812111498263
+khyber pakhtunkhwa|chitral,0.8458618342479852
+khyber pakhtunkhwa|shangla,0.7461763301823364
+khyber pakhtunkhwa|malakand,0.9499525720584968
+khyber pakhtunkhwa|bonair,0.6771078069799554
+khyber pakhtunkhwa|peshawar,0.9830803409197922
+khyber pakhtunkhwa|charsada,0.955182925259744
+khyber pakhtunkhwa|nowshera,0.9797176169500796
+khyber pakhtunkhwa|kohat,0.8822805542519543
+khyber pakhtunkhwa|karak,0.9124969534054423
+khyber pakhtunkhwa|hangu,0.9252773379340404
+khyber pakhtunkhwa|d.i.khan,0.9495590080543566
+khyber pakhtunkhwa|tank,0.9686843537587908
+khyber pakhtunkhwa|manshera,0.6743457185531896
+khyber pakhtunkhwa|abbottabad,0.8868393747919702
+khyber pakhtunkhwa|batagram,0.7396348756659115
+khyber pakhtunkhwa|kohistan,0.437633307410505
+khyber pakhtunkhwa|haripur,0.9308501946238226
+khyber pakhtunkhwa|bannu,0.9976675916897304
+khyber pakhtunkhwa|lakki marwat,0.9805655905632494
+khyber pakhtunkhwa|mardan,0.9832930735836984
+khyber pakhtunkhwa|swabi,0.9368606761513154
+balochistan|harnai,0.5264801616266266
+balochistan|sherani,0.3786550275437952
+kpk|bannu,0.9976675916897304
+kpk|lakki marwat,0.9805655905632494
+kpk|d.i.khan,0.9495590080543566
+kpk|tank,0.9686843537587908
+kpk|abbottabad,0.8868393747919702
+kpk|batagram,0.7396348756659115
+kpk|haripur,0.9308501946238226
+kpk|kohistan,0.437633307410505
+kpk|manshera,0.6743457185531896
+kpk|torgarh,0.6743457185531896
+kpk|hangu,0.9252773379340404
+kpk|karak,0.9124969534054423
+kpk|kohat,0.8822805542519543
+kpk|bonair,0.6771078069799554
+kpk|chitral,0.8458618342479852
+kpk|lower dir,0.9067812111498263
+kpk|malakand,0.9499525720584968
+kpk|shangla,0.7461763301823364
+kpk|swat,0.8778653169045584
+kpk|upper dir,0.8561934225568388
+kpk|mardan,0.9832930735836984
+kpk|swabi,0.9368606761513154
+kpk|charsada,0.955182925259744
+kpk|nowsehra,0.9797176169500796
+kpk|peshawar,0.9830803409197922
+punjab|bhawanagar,0.7781015960100768
+punjab|rahim yar khan,0.7461142061558387
+punjab|d.g khan,0.696272146592288
+punjab|t.t singh,0.948242910707243
+punjab|hafaizabad,0.9352117085208862
+punjab|sheikhupura,0.9559776126241925
+punjab|lodhrean,0.6588162470113128
+punjab|ättock,0.8629209487722141
+punjab|pakpatan,0.7680460260123345
+punjab|bhakar,0.831796118862051
+punjab|m ianwali,0.8361895190964201
+sindh|baddin,0.5018002597052292
+sindh|mitiari,0.8777932586093058
+sindh|tando mohd khan,0.8777932586093058
+sindh|shiokarpur,0.9137714278378566
+sindh|ümer kot,0.633438191543145
+sindh|nawabsha,0.8831854489170184
+balochistan|lasbella,0.4771515373044384
+balochistan|gawadar,0.5583304562932215
+balochistan|keych/turbat,0.3132849460980073
+balochistan|jaffarabad,0.8939192466405458
+balochistan|bolan/kachhi,0.7937536805622774
+balochistan|nauski,0.3157468500917668
+balochistan|qilla saifullah,0.3320297540311281
+balochistan|loralai,0.6450462257135504
+balochistan|sheani,0.3786550275437952
+ïslamabad|islamabad,
+kp|chitral,0.8458618342479852
+kp|upper dir,0.8561934225568388
+kp|lower dir,0.9067812111498263
+kp|swat,0.8778653169045584
+kp|shangla,0.7461763301823364
+kp|buner,0.6771078069799554
+kp|malakand,0.9499525720584968
+kp|kohistan,0.437633307410505
+kp|mansehra,0.6743457185531896
+kp|batagram,0.7396348756659115
+kp|abbottabad,0.8868393747919702
+kp|haripur,0.9308501946238226
+kp|tor ghar,0.6743457185531896
+kp|mardan,0.9832930735836984
+kp|swabi,0.9368606761513154
+kp|charsadda,0.955182925259744
+kp|peshawar,0.9830803409197922
+kp|nowshera,0.9797176169500796
+kp|kohat,0.8822805542519543
+kp|hangu,0.9252773379340404
+kp|karak,0.9124969534054423
+kp|bannu,0.9976675916897304
+kp|lakki marwat,0.9805655905632494
+kp|d. i. khan,0.9495590080543566
+kp|tank,0.9686843537587908
+punjab|jhelum,0.9661795473957115
+punjab|t.t. singh,0.948242910707243
+punjab|d. g. khan,0.696272146592288
+sindh|naushahro feroze,0.8885914134897691
+sindh|shaheed benazir abad,0.8831854489170184
+sindh|tando mohammad khan,0.8777932586093058
+sindh|matiari,0.8777932586093058
+sindh|sujawal,0.4150245744248099
+sindh|mirpur khas,0.633438191543145
+balochistan|pishin,0.8183785932030826
+balochistan|killa abdullah,0.7736260182163335
+balochistan|chagai,0.3157468500917668
+balochistan|killa saifullah,0.3320297540311281
+balochistan|sheerani,0.3786550275437952
+balochistan|bolan/ kachhi,0.7937536805622774
+balochistan|nasirabad/ tamboo,0.6337237801574895
+balochistan|lasbela,0.4771515373044384
+khyber pakhtunkhwa|bajur,
+khyber pakhtunkhwa|bunair,0.6771078069799554
+khyber pakhtunkhwa|d. i. khan,0.9495590080543566
+khyber pakhtunkhwa|khyber,
+khyber pakhtunkhwa|kurram,
+khyber pakhtunkhwa|mansehra,0.6743457185531896
+khyber pakhtunkhwa|mohmand,
+khyber pakhtunkhwa|north waziristan,
+khyber pakhtunkhwa|orakzai,
+khyber pakhtunkhwa|south waziristan,
+khyber pakhtunkhwa|tor garh,0.6743457185531896
+sindh|karachi central,0.9468262717765576
+sindh|karachi east,0.9468262717765576
+sindh|karachi malir,0.9468262717765576
+sindh|karachi south,0.9468262717765576
+sindh|karachi west,0.9468262717765576
+sindh|korangi,0.9468262717765576
+sindh|shaheed banazir abad,0.8831854489170184
+sindh|tando muhammad khan,0.8777932586093058
+balochistan|duki,0.6450462257135504
+balochistan|kachhi/ bolan,0.7937536805622774
+balochistan|kech/turbat,0.3132849460980073
+balochistan|shaheed sikandar abad,0.4868639890880583
+balochistan|sohbatpur,0.8939192466405458

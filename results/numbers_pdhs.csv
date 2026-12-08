@@ -1,0 +1,71 @@
+key,what,value,source
+pd_N_nn,"PDHS neonatal sample, four provinces","80,158",44
+pd_mean_nn,"Mean neonatal per 1,000",44.4,44
+pd_grid,Share with electricity (%),90.8,44
+pd_pool,"Pooled PDHS: grid x shortfall, neonatal",-0.012 (0.553),44
+pd_pool_p,p,0.982,44
+pd_pool_N,N,"74,849",44
+pd_pool_lo,CI low,-1.10,44
+pd_pool_hi,CI high,1.07,44
+pd_pool_jump,Crisis effect (21.3 pp),-0.3,44
+pd_pool_jump_lo,CI low,-23.4,44
+pd_pool_jump_hi,CI high,22.9,44
+pd_pool_bin,"Pooled PDHS: binary 2008-2017 vs 1997-2004, neonatal",1.771 (12.792),44
+pd_pool_bin_p,p,0.890,44
+pd_pool_bin_N,N,"59,709",44
+pd_pool_bin_lo,CI low,-23.36,44
+pd_pool_bin_hi,CI high,26.90,44
+pd_pool_inf,"Pooled PDHS: grid x shortfall, infant",-0.439 (0.669),44
+pd_pool_inf_p,p,0.512,44
+pd_pool_inf_N,N,"69,779",44
+pd_pool_inf_lo,CI low,-1.75,44
+pd_pool_inf_hi,CI high,0.87,44
+pd_pool_w,"Pooled PDHS, survey weights",-0.484 (0.947),44
+pd_pool_w_p,p,0.610,44
+pd_pool_w_N,N,"74,778",44
+pd_pool_w_lo,CI low,-2.34,44
+pd_pool_w_hi,CI high,1.38,44
+pd_s2006,PDHS 2006-07: grid x shortfall,2.188 (3.690),44
+pd_s2006_p,p,0.554,44
+pd_s2006_N,N,"15,404",44
+pd_s2006_lo,CI low,-5.12,44
+pd_s2006_hi,CI high,9.50,44
+pd_s2012,PDHS 2012-13: grid x shortfall,-0.099 (0.786),44
+pd_s2012_p,p,0.900,44
+pd_s2012_N,N,"27,380",44
+pd_s2012_lo,CI low,-1.64,44
+pd_s2012_hi,CI high,1.45,44
+pd_s2017,PDHS 2017-18: grid x shortfall,0.066 (0.747),44
+pd_s2017_p,p,0.930,44
+pd_s2017_N,N,"32,008",44
+pd_s2017_lo,CI low,-1.41,44
+pd_s2017_hi,CI high,1.55,44
+pd_s06_fake,"PDHS 2006-07: placebo break 2001, births 1997-2004 (per 1,000)",6.781 (16.186),44
+pd_s06_fake_p,p,0.676,44
+pd_s06_fake_N,N,"12,353",44
+pd_s06_fake_lo,CI low,-25.29,44
+pd_s06_fake_hi,CI high,38.85,44
+pd_s06_onset,"PDHS 2006-07: births 2005-07 vs 1997-2004 (per 1,000)",-25.529 (26.167),44
+pd_s06_onset_p,p,0.331,44
+pd_s06_onset_N,N,"15,404",44
+pd_s06_onset_lo,CI low,-77.37,44
+pd_s06_onset_hi,CI high,26.31,44
+pd_s12_bin,"PDHS 2012-13: binary 2008-2012 vs 1997-2004 (per 1,000)",3.474 (18.561),44
+pd_s12_bin_p,p,0.852,44
+pd_s12_bin_N,N,"20,634",44
+pd_s12_bin_lo,CI low,-33.01,44
+pd_s12_bin_hi,CI high,39.96,44
+pd_s12_bin0204,"PDHS 2012-13: binary vs 2002-04 (per 1,000)",0.966 (25.598),44
+pd_s12_bin0204_p,p,0.970,44
+pd_s12_bin0204_N,N,"12,113",44
+pd_s12_bin0204_lo,CI low,-49.36,44
+pd_s12_bin0204_hi,CI high,51.29,44
+pd_es_pre_p,Pooled event study: pre-trend p,0.854,44
+pd_es1,Event coefficient period 1,-5.6 (12.9),44
+pd_es2,Event coefficient period 2,0.7 (11.3),44
+pd_es4,Event coefficient period 4,11.0 (12.7),44
+pd_es5,Event coefficient period 5,5.1 (13.5),44
+pd_es6,Event coefficient period 6,-18.4 (17.0),44
+pd_es7,Event coefficient period 7,-9.2 (21.2),44
+pd_es8,Event coefficient period 8,-35.0 (32.0),44
+pd_es_crisis,Crisis bins average relative to 2003-05,"-7.5 [-37.2, 22.2]",44

@@ -1,0 +1,30 @@
+key,what,value,source
+hi_districts,Districts >= 90% electrified,40,29
+hi_gridshare,Grid share of births in those districts (%),95.5,29
+hi_nn_b,Neonatal b,0.677,29
+hi_nn_se,SE,0.314,29
+hi_nn_p,p,0.037,29
+hi_nn_N,N,"125,500",29
+hi_jump,Crisis jump (21.3 pp),14.4,29
+hi_jump_lo,CI low,0.9,29
+hi_jump_hi,CI high,27.9,29
+hi_mean,"Mean neonatal per 1,000",31.2,29
+hi_wcb,Wild cluster bootstrap p,0.040,29
+hi_tw_p,Two-way clustered p,0.051,29
+hi_inf_b,Infant b,0.595,29
+hi_inf_se,Infant SE,0.392,29
+hi_inf_p,Infant p,0.138,29
+hi_pre_p,Event study pre-trend p,0.754,29
+hi_post_p,Event study crisis bins joint p,0.495,29
+hi_es1,Event coefficient period 1,-6.4 (16.3),29
+hi_es2,Event coefficient period 2,-8.4 (11.5),29
+hi_es4,Event coefficient period 4,2.4 (12.6),29
+hi_es5,Event coefficient period 5,9.1 (9.2),29
+hi_es6,Event coefficient period 6,9.8 (8.5),29
+hi_es7,Event coefficient period 7,14.7 (9.5),29
+hi_es8,Event coefficient period 8,19.1 (10.3),29
+hi_fake,Placebo break 2001,12.0 (15.1),29
+hi_from2002,Births 2002-2018,0.498 (0.350),29
+hi_bal_female,Balance female,-0.00103 (0.00072),29
+hi85,Threshold 85%,0.522 (0.217),29
+hi95,Threshold 95%,0.553 (0.413),29

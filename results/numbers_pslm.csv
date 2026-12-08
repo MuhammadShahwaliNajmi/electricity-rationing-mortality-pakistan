@@ -1,0 +1,25 @@
+key,what,value,source
+p_bcg_alt,bcg: solar counted as electricity in 2019-20,-0.0020 (0.0008),28_pslm_revised.do
+p_bcg_trend,bcg: with grid x province trends,0.0010 (0.0014),28_pslm_revised.do
+p_bcg_no2020,bcg: excluding 2019-20,-0.0018 (0.0009),28_pslm_revised.do
+p_bcg_mean,bcg: mean,0.791,28_pslm_revised.do
+p_measles_alt,measles: solar counted as electricity in 2019-20,-0.0024 (0.0013),28_pslm_revised.do
+p_measles_trend,measles: with grid x province trends,-0.0012 (0.0017),28_pslm_revised.do
+p_measles_no2020,measles: excluding 2019-20,-0.0025 (0.0013),28_pslm_revised.do
+p_measles_mean,measles: mean,0.684,28_pslm_revised.do
+p_diarr_alt,diarr: solar counted as electricity in 2019-20,0.0003 (0.0005),28_pslm_revised.do
+p_diarr_trend,diarr: with grid x province trends,0.0003 (0.0006),28_pslm_revised.do
+p_diarr_no2020,diarr: excluding 2019-20,0.0003 (0.0005),28_pslm_revised.do
+p_diarr_mean,diarr: mean,0.102,28_pslm_revised.do
+p_prenatal_alt,prenatal: solar counted as electricity in 2019-20,-0.0031 (0.0008),28_pslm_revised.do
+p_prenatal_trend,prenatal: with grid x province trends,-0.0004 (0.0015),28_pslm_revised.do
+p_prenatal_no2020,prenatal: excluding 2019-20,-0.0028 (0.0009),28_pslm_revised.do
+p_prenatal_mean,prenatal: mean,0.568,28_pslm_revised.do
+p_facility_alt,facility: solar counted as electricity in 2019-20,0.0001 (0.0007),28_pslm_revised.do
+p_facility_trend,facility: with grid x province trends,0.0001 (0.0010),28_pslm_revised.do
+p_facility_no2020,facility: excluding 2019-20,-0.0001 (0.0007),28_pslm_revised.do
+p_facility_mean,facility: mean,0.360,28_pslm_revised.do
+p_skilled_alt,skilled: solar counted as electricity in 2019-20,-0.0005 (0.0006),28_pslm_revised.do
+p_skilled_trend,skilled: with grid x province trends,0.0004 (0.0010),28_pslm_revised.do
+p_skilled_no2020,skilled: excluding 2019-20,-0.0006 (0.0006),28_pslm_revised.do
+p_skilled_mean,skilled: mean,0.353,28_pslm_revised.do

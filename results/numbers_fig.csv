@@ -1,0 +1,7 @@
+key,what,value,source
+sf_fy2020,NTDC shortfall share FY2020,15.8,31_fig1.do
+sf_fy2021,NTDC shortfall share FY2021,21.4,31_fig1.do
+sf_fy2022,NTDC shortfall share FY2022,21.6,31_fig1.do
+sf_fy2023,NTDC shortfall share FY2023,15.4,31_fig1.do
+cp_growth,Computed peak growth 2004-05 to 2016-17 (%),104,31_fig1.do
+rp_growth,Recorded peak growth 2004-05 to 2016-17 (%),54,31_fig1.do

@@ -1,0 +1,81 @@
+key,what,value,source
+r2d_thr50,Threshold 50%,0.285 (0.184),36
+r2d_thr50_p,p,0.124,36
+r2d_thr55,Threshold 55%,0.304 (0.190),36
+r2d_thr55_p,p,0.112,36
+r2d_thr60,Threshold 60%,0.380 (0.185),36
+r2d_thr60_p,p,0.043,36
+r2d_thr65,Threshold 65%,0.437 (0.194),36
+r2d_thr65_p,p,0.027,36
+r2d_thr70,Threshold 70%,0.324 (0.205),36
+r2d_thr70_p,p,0.118,36
+r2d_thr75,Threshold 75%,0.308 (0.224),36
+r2d_thr75_p,p,0.174,36
+r2d_thr80,Threshold 80%,0.442 (0.236),36
+r2d_thr80_p,p,0.065,36
+r2d_thr85,Threshold 85%,0.522 (0.217),36
+r2d_thr85_p,p,0.019,36
+r2d_thr90,Threshold 90%,0.677 (0.314),36
+r2d_thr90_p,p,0.037,36
+r2d_thr95,Threshold 95%,0.553 (0.413),36
+r2d_thr95_p,p,0.198,36
+r2d_hi_nooff,"Subsample, off-grid households dropped",0.819 (0.403),36
+r2d_hi_nooff_p,p,0.049,36
+r2d_hi_nooff_N,N,"122,025",36
+r2d_hi_nokp,Subsample without KP,1.000 (0.490),36
+r2d_hi_nokp_p,p,0.052,36
+r2d_hi_nokp_N,N,"90,223",36
+r2d_hi_webb,"Wild bootstrap p, Webb weights, 40 clusters",0.038,36
+r2d_none_bin,"Grid vs no electricity, binary",6.527 (5.294),36
+r2d_none_bin_p,p,0.220,36
+r2d_none_bin_N,N,"257,924",36
+r2d_none_bin_lo,CI low,-4.0,36
+r2d_none_bin_hi,CI high,17.0,36
+r2d_ord_grid,Ordering model: grid x shortfall (base no electricity),0.330 (0.202),36
+r2d_ord_grid_p,p,0.105,36
+r2d_ord_grid_N,N,"345,326",36
+r2d_ord_off,Ordering model: off-grid x shortfall,0.343 (0.214),36
+r2d_ord_off_p,p,0.112,36
+r2d_ord_off_N,N,"345,326",36
+r2d_ord_eq_p,"p, grid = off-grid",0.936,36
+r2d_msg,Identifying mothers reweighted to all mothers (MSG),0.025 (0.423),36
+r2d_msg_p,p,0.954,36
+r2d_msg_N,N,"140,089",36
+r2d_msg_unw,"Identifying mothers, unweighted",0.156 (0.171),36
+r2d_msg_unw_p,p,0.362,36
+r2d_msg_unw_N,N,"140,093",36
+r2d_q12,Poorest two quintiles only,0.032 (0.176),36
+r2d_q12_p,p,0.855,36
+r2d_q12_N,N,"174,168",36
+r2d_ctr_trends,"Wealth, education and urban x birth-year FE",-0.021 (0.174),36
+r2d_ctr_trends_p,p,0.906,36
+r2d_ctr_trends_N,N,"345,322",36
+r2d_ctr_trends_bin,"Same, binary contrast",-1.636 (4.211),36
+r2d_ctr_trends_bin_p,p,0.698,36
+r2d_ctr_trends_bin_N,N,"281,249",36
+r2d_app_fridge04,Grid x shortfall x standardized fridge04,0.123 (0.162),36
+r2d_app_fridge04_p,p,0.449,36
+r2d_app_fridge04_N,N,"323,775",36
+r2d_app_fan04,Grid x shortfall x standardized fan04,-0.046 (0.065),36
+r2d_app_fan04_p,p,0.487,36
+r2d_app_fan04_N,N,"323,775",36
+r2d_pconn_mean,"Mean p(connected at birth), grid births 2008-2017",0.981,36
+r2d_pconn_mean_pre,"Mean p(connected at birth), grid births 1997-2004",0.920,36
+r2d_pconn,Treatment scaled by p(connected at birth),0.186 (0.149),36
+r2d_pconn_p,p,0.214,36
+r2d_pconn_N,N,"342,834",36
+r2d_pconn_base,"Main specification, same sample",0.165 (0.148),36
+r2d_pconn_base_p,p,0.268,36
+r2d_pconn_base_N,N,"342,834",36
+r2d_r_wb1,Window: birth month and next month,0.192 (0.134),36
+r2d_r_wb1_p,p,0.156,36
+r2d_r_wb1_N,N,"345,326",36
+r2d_r_cens12,At least 12 months between birth and interview,0.166 (0.148),36
+r2d_r_cens12_p,p,0.265,36
+r2d_r_cens12_N,N,"332,349",36
+r2d_r_bo24,Birth orders 2-4,0.501 (0.222),36
+r2d_r_bo24_p,p,0.026,36
+r2d_r_bo24_N,N,"174,626",36
+r2d_r_firstpre,Mothers whose first birth in the sample is before 2005,0.147 (0.169),36
+r2d_r_firstpre_p,p,0.387,36
+r2d_r_firstpre_N,N,"172,401",36

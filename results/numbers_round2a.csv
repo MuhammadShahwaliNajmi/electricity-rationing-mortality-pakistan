@@ -1,0 +1,80 @@
+key,what,value,source
+r2a_hd_all_est,"Crisis-average event coefficient, all",1.2,32
+r2a_hd_all_lo,"CI low, all",-5.8,32
+r2a_hd_all_hi,"CI high, all",8.1,32
+r2a_hd_all_rm1_lb,"RM Mbar row 1 lower, all",-5.7,32
+r2a_hd_all_rm1_ub,"RM Mbar row 1 upper, all",8.0,32
+r2a_hd_all_rm1_m,"RM Mbar row 1 value, all",.,32
+r2a_hd_all_rm2_lb,"RM Mbar row 2 lower, all",-5.6,32
+r2a_hd_all_rm2_ub,"RM Mbar row 2 upper, all",8.0,32
+r2a_hd_all_rm2_m,"RM Mbar row 2 value, all",0.0,32
+r2a_hd_all_rm3_lb,"RM Mbar row 3 lower, all",-20.6,32
+r2a_hd_all_rm3_ub,"RM Mbar row 3 upper, all",20.3,32
+r2a_hd_all_rm3_m,"RM Mbar row 3 value, all",0.5,32
+r2a_hd_all_rm4_lb,"RM Mbar row 4 lower, all",-39.2,32
+r2a_hd_all_rm4_ub,"RM Mbar row 4 upper, all",38.6,32
+r2a_hd_all_rm4_m,"RM Mbar row 4 value, all",1.0,32
+r2a_hd_all_rm5_lb,"RM Mbar row 5 lower, all",-58.1,32
+r2a_hd_all_rm5_ub,"RM Mbar row 5 upper, all",57.4,32
+r2a_hd_all_rm5_m,"RM Mbar row 5 value, all",1.5,32
+r2a_hd_all_rm6_lb,"RM Mbar row 6 lower, all",-77.1,32
+r2a_hd_all_rm6_ub,"RM Mbar row 6 upper, all",76.2,32
+r2a_hd_all_rm6_m,"RM Mbar row 6 value, all",2.0,32
+r2a_hd_all_sd1_lb,"SD M row 1 lower, all",-5.7,32
+r2a_hd_all_sd1_ub,"SD M row 1 upper, all",8.0,32
+r2a_hd_all_sd1_m,"SD M row 1 value, all",.,32
+r2a_hd_all_sd2_lb,"SD M row 2 lower, all",-28.5,32
+r2a_hd_all_sd2_ub,"SD M row 2 upper, all",12.9,32
+r2a_hd_all_sd2_m,"SD M row 2 value, all",0.0,32
+r2a_hd_all_sd3_lb,"SD M row 3 lower, all",-33.1,32
+r2a_hd_all_sd3_ub,"SD M row 3 upper, all",16.8,32
+r2a_hd_all_sd3_m,"SD M row 3 value, all",1.0,32
+r2a_hd_all_sd4_lb,"SD M row 4 lower, all",-41.0,32
+r2a_hd_all_sd4_ub,"SD M row 4 upper, all",23.5,32
+r2a_hd_all_sd4_m,"SD M row 4 value, all",2.0,32
+r2a_hd_all_sd5_lb,"SD M row 5 lower, all",-48.8,32
+r2a_hd_all_sd5_ub,"SD M row 5 upper, all",30.4,32
+r2a_hd_all_sd5_m,"SD M row 5 value, all",3.0,32
+r2a_hd_hi_est,"Crisis-average event coefficient, hi",11.2,32
+r2a_hd_hi_lo,"CI low, hi",-5.5,32
+r2a_hd_hi_hi,"CI high, hi",27.9,32
+r2a_hd_hi_rm1_lb,"RM Mbar row 1 lower, hi",-5.0,32
+r2a_hd_hi_rm1_ub,"RM Mbar row 1 upper, hi",27.4,32
+r2a_hd_hi_rm1_m,"RM Mbar row 1 value, hi",.,32
+r2a_hd_hi_rm2_lb,"RM Mbar row 2 lower, hi",-4.8,32
+r2a_hd_hi_rm2_ub,"RM Mbar row 2 upper, hi",27.2,32
+r2a_hd_hi_rm2_m,"RM Mbar row 2 value, hi",0.0,32
+r2a_hd_hi_rm3_lb,"RM Mbar row 3 lower, hi",-37.3,32
+r2a_hd_hi_rm3_ub,"RM Mbar row 3 upper, hi",59.4,32
+r2a_hd_hi_rm3_m,"RM Mbar row 3 value, hi",0.5,32
+r2a_hd_hi_rm4_lb,"RM Mbar row 4 lower, hi",-81.2,32
+r2a_hd_hi_rm4_ub,"RM Mbar row 4 upper, hi",103.6,32
+r2a_hd_hi_rm4_m,"RM Mbar row 4 value, hi",1.0,32
+r2a_hd_hi_rm5_lb,"RM Mbar row 5 lower, hi",-125.8,32
+r2a_hd_hi_rm5_ub,"RM Mbar row 5 upper, hi",148.3,32
+r2a_hd_hi_rm5_m,"RM Mbar row 5 value, hi",1.5,32
+r2a_hd_hi_rm6_lb,"RM Mbar row 6 lower, hi",-171.0,32
+r2a_hd_hi_rm6_ub,"RM Mbar row 6 upper, hi",193.0,32
+r2a_hd_hi_rm6_m,"RM Mbar row 6 value, hi",2.0,32
+r2a_hd_hi_sd1_lb,"SD M row 1 lower, hi",-5.0,32
+r2a_hd_hi_sd1_ub,"SD M row 1 upper, hi",27.4,32
+r2a_hd_hi_sd1_m,"SD M row 1 value, hi",.,32
+r2a_hd_hi_sd2_lb,"SD M row 2 lower, hi",-53.5,32
+r2a_hd_hi_sd2_ub,"SD M row 2 upper, hi",49.4,32
+r2a_hd_hi_sd2_m,"SD M row 2 value, hi",0.0,32
+r2a_hd_hi_sd3_lb,"SD M row 3 lower, hi",-55.7,32
+r2a_hd_hi_sd3_ub,"SD M row 3 upper, hi",51.3,32
+r2a_hd_hi_sd3_m,"SD M row 3 value, hi",1.0,32
+r2a_hd_hi_sd4_lb,"SD M row 4 lower, hi",-61.3,32
+r2a_hd_hi_sd4_ub,"SD M row 4 upper, hi",56.3,32
+r2a_hd_hi_sd4_m,"SD M row 4 value, hi",2.0,32
+r2a_hd_hi_sd5_lb,"SD M row 5 lower, hi",-68.5,32
+r2a_hd_hi_sd5_ub,"SD M row 5 upper, hi",62.8,32
+r2a_hd_hi_sd5_m,"SD M row 5 value, hi",3.0,32
+r2a_lin_all_step,"Crisis step beyond linear dose, all",-9.03 (4.95),32
+r2a_lin_all_p,"p of step, all",0.070,32
+r2a_lin_hi_step,"Crisis step beyond linear dose, hi",2.45 (14.52),32
+r2a_lin_hi_p,"p of step, hi",0.867,32
+r2a_ri_all_p,"RI p (grid permuted within district), all",0.294,32
+r2a_ri_reps,RI replications,200,32
+r2a_ri_hi_p,"RI p (grid permuted within district), hi",0.015,32

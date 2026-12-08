@@ -1,0 +1,33 @@
+key,what,value,source
+val_lit_share_b,Validation lit_share on SF x HighLoss,-0.00183,30_parse_disco_logs.py
+val_lit_share_se,SE,0.00120,30_parse_disco_logs.py
+val_lit_share_p,p,0.128,30_parse_disco_logs.py
+val_lit_share_yfe_b,"Validation lit_share, year FE only",0.00210,30_parse_disco_logs.py
+val_lit_share_yfe_p,p,0.009,30_parse_disco_logs.py
+val_ln_lights_b,Validation ln_lights on SF x HighLoss,0.03460,30_parse_disco_logs.py
+val_ln_lights_se,SE,0.01057,30_parse_disco_logs.py
+val_ln_lights_p,p,0.001,30_parse_disco_logs.py
+val_ln_lights_yfe_b,"Validation ln_lights, year FE only",0.00143,30_parse_disco_logs.py
+val_ln_lights_yfe_p,p,0.745,30_parse_disco_logs.py
+val_es_pre_p,Validation event study pre-trend p,0.035,30_parse_disco_logs.py
+dA_nn1000_b2,Design A b2 nn1000,-0.140,30_parse_disco_logs.py
+dA_nn1000_se2,SE,0.371,30_parse_disco_logs.py
+dA_nn1000_p2,p,0.705,30_parse_disco_logs.py
+dA_nn1000_N,N,"333,091",30_parse_disco_logs.py
+dA_nn1000_wcb,DISCO-level wild bootstrap p,0.620,30_parse_disco_logs.py
+dA_cont_nn1000,Design A continuous loss nn1000,0.033 (0.191),30_parse_disco_logs.py
+dA_ptrend_nn1000,Design A prov trends nn1000,0.089 (0.397),30_parse_disco_logs.py
+dA_notesco_nn1000,Design A excl TESCO+flagged nn1000,-0.330 (0.469),30_parse_disco_logs.py
+dA_plac_nn1000,Design A placebo offgrid nn1000,0.010 (0.687),30_parse_disco_logs.py
+dA_inf1000_b2,Design A b2 inf1000,-0.467,30_parse_disco_logs.py
+dA_inf1000_se2,SE,0.425,30_parse_disco_logs.py
+dA_inf1000_p2,p,0.274,30_parse_disco_logs.py
+dA_inf1000_N,N,"319,002",30_parse_disco_logs.py
+dA_inf1000_wcb,DISCO-level wild bootstrap p,0.205,30_parse_disco_logs.py
+dA_cont_inf1000,Design A continuous loss inf1000,-0.069 (0.210),30_parse_disco_logs.py
+dA_ptrend_inf1000,Design A prov trends inf1000,-0.463 (0.496),30_parse_disco_logs.py
+dA_notesco_inf1000,Design A excl TESCO+flagged inf1000,-0.620 (0.505),30_parse_disco_logs.py
+dA_plac_inf1000,Design A placebo offgrid inf1000,-1.146 (0.841),30_parse_disco_logs.py
+dA_bal_female_p,Design A balance female p,0.795,30_parse_disco_logs.py
+dA_bal_multiple_p,Design A balance multiple p,0.402,30_parse_disco_logs.py
+dA_es_pre,Design A event study pre-trend p,0.614,30_parse_disco_logs.py

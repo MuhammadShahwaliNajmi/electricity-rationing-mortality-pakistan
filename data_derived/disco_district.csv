@@ -1,0 +1,127 @@
+province,dist_h,disco,loss1617,highloss,verify
+Balochistan,Awaran,QESCO,23.08,1.0,0
+Balochistan,Barkhan,QESCO,23.08,1.0,0
+Balochistan,Chagai,QESCO,23.08,1.0,0
+Balochistan,Dera Bugti,QESCO,23.08,1.0,0
+Balochistan,Gwadar,QESCO,23.08,1.0,0
+Balochistan,Harnai,QESCO,23.08,1.0,0
+Balochistan,Jaffarabad,QESCO,23.08,1.0,0
+Balochistan,Jhal Magsi,QESCO,23.08,1.0,0
+Balochistan,Kachhi,QESCO,23.08,1.0,0
+Balochistan,Kalat,QESCO,23.08,1.0,0
+Balochistan,Kech,QESCO,23.08,1.0,0
+Balochistan,Kharan,QESCO,23.08,1.0,0
+Balochistan,Khuzdar,QESCO,23.08,1.0,0
+Balochistan,Killa Abdullah,QESCO,23.08,1.0,0
+Balochistan,Killa Saifullah,QESCO,23.08,1.0,0
+Balochistan,Kohlu,QESCO,23.08,1.0,0
+Balochistan,Lasbela,QESCO,23.08,1.0,1
+Balochistan,Loralai,QESCO,23.08,1.0,0
+Balochistan,Mastung,QESCO,23.08,1.0,0
+Balochistan,Musakhel,QESCO,23.08,1.0,0
+Balochistan,Nasirabad,QESCO,23.08,1.0,0
+Balochistan,Nushki,QESCO,23.08,1.0,0
+Balochistan,Panjgur,QESCO,23.08,1.0,0
+Balochistan,Pishin,QESCO,23.08,1.0,0
+Balochistan,Quetta,QESCO,23.08,1.0,0
+Balochistan,Sherani,QESCO,23.08,1.0,0
+Balochistan,Sibi,QESCO,23.08,1.0,0
+Balochistan,Washuk,QESCO,23.08,1.0,0
+Balochistan,Zhob,QESCO,23.08,1.0,0
+Balochistan,Ziarat,QESCO,23.08,1.0,0
+KP,Abbottabad,PESCO,32.6,1.0,0
+KP,Bajaur,TESCO,15.4,0.0,0
+KP,Bannu,PESCO,32.6,1.0,0
+KP,Batagram,PESCO,32.6,1.0,0
+KP,Buner,PESCO,32.6,1.0,0
+KP,Charsadda,PESCO,32.6,1.0,0
+KP,Chitral,PESCO,32.6,1.0,0
+KP,Dera Ismail Khan,PESCO,32.6,1.0,0
+KP,Hangu,PESCO,32.6,1.0,0
+KP,Haripur,PESCO,32.6,1.0,0
+KP,Karak,PESCO,32.6,1.0,0
+KP,Khyber,TESCO,15.4,0.0,0
+KP,Kohat,PESCO,32.6,1.0,0
+KP,Kohistan,PESCO,32.6,1.0,0
+KP,Kurram,TESCO,15.4,0.0,0
+KP,Lakki Marwat,PESCO,32.6,1.0,0
+KP,Lower Dir,PESCO,32.6,1.0,0
+KP,Malakand,PESCO,32.6,1.0,0
+KP,Mansehra,PESCO,32.6,1.0,0
+KP,Mardan,PESCO,32.6,1.0,0
+KP,Mohmand,TESCO,15.4,0.0,0
+KP,North Waziristan,TESCO,15.4,0.0,0
+KP,Nowshera,PESCO,32.6,1.0,0
+KP,Orakzai,TESCO,15.4,0.0,0
+KP,Peshawar,PESCO,32.6,1.0,0
+KP,Shangla,PESCO,32.6,1.0,0
+KP,South Waziristan,TESCO,15.4,0.0,0
+KP,Swabi,PESCO,32.6,1.0,0
+KP,Swat,PESCO,32.6,1.0,0
+KP,Tank,PESCO,32.6,1.0,0
+KP,Tor Ghar,PESCO,32.6,1.0,0
+KP,Upper Dir,PESCO,32.6,1.0,0
+Punjab,Attock,IESCO,9.0,0.0,0
+Punjab,Bahawalnagar,MEPCO,16.9,0.0,0
+Punjab,Bahawalpur,MEPCO,16.9,0.0,0
+Punjab,Bhakkar,FESCO,10.6,0.0,0
+Punjab,Chakwal,IESCO,9.0,0.0,0
+Punjab,Chiniot,FESCO,10.6,0.0,0
+Punjab,Dera Ghazi Khan,MEPCO,16.9,0.0,0
+Punjab,Faisalabad,FESCO,10.6,0.0,0
+Punjab,Gujranwala,GEPCO,10.2,0.0,0
+Punjab,Gujrat,GEPCO,10.2,0.0,0
+Punjab,Hafizabad,GEPCO,10.2,0.0,0
+Punjab,Jhang,FESCO,10.6,0.0,0
+Punjab,Jhelum,IESCO,9.0,0.0,0
+Punjab,Kasur,LESCO,13.8,0.0,0
+Punjab,Khanewal,MEPCO,16.9,0.0,0
+Punjab,Khushab,FESCO,10.6,0.0,0
+Punjab,Lahore,LESCO,13.8,0.0,0
+Punjab,Layyah,MEPCO,16.9,0.0,0
+Punjab,Lodhran,MEPCO,16.9,0.0,0
+Punjab,Mandi Bahauddin,GEPCO,10.2,0.0,0
+Punjab,Mianwali,FESCO,10.6,0.0,0
+Punjab,Multan,MEPCO,16.9,0.0,0
+Punjab,Muzaffargarh,MEPCO,16.9,0.0,0
+Punjab,Nankana Sahib,LESCO,13.8,0.0,0
+Punjab,Narowal,GEPCO,10.2,0.0,0
+Punjab,Okara,LESCO,13.8,0.0,0
+Punjab,Pakpattan,MEPCO,16.9,0.0,0
+Punjab,Rahim Yar Khan,MEPCO,16.9,0.0,0
+Punjab,Rajanpur,MEPCO,16.9,0.0,0
+Punjab,Rawalpindi,IESCO,9.0,0.0,0
+Punjab,Sahiwal,MEPCO,16.9,0.0,0
+Punjab,Sargodha,FESCO,10.6,0.0,0
+Punjab,Sheikhupura,LESCO,13.8,0.0,0
+Punjab,Sialkot,GEPCO,10.2,0.0,0
+Punjab,Toba Tek Singh,FESCO,10.6,0.0,0
+Punjab,Vehari,MEPCO,16.9,0.0,0
+Sindh,Badin,HESCO,30.63,1.0,0
+Sindh,Dadu,SEPCO,37.9,1.0,0
+Sindh,Ghotki,SEPCO,37.9,1.0,0
+Sindh,Hyderabad,HESCO,30.63,1.0,0
+Sindh,Jacobabad,SEPCO,37.9,1.0,0
+Sindh,Jamshoro,HESCO,30.63,1.0,1
+Sindh,Kambar Shahdad Kot,SEPCO,37.9,1.0,0
+Sindh,Karachi Central,KE,,,0
+Sindh,Karachi East,KE,,,0
+Sindh,Karachi Malir,KE,,,0
+Sindh,Karachi South,KE,,,0
+Sindh,Karachi West,KE,,,0
+Sindh,Kashmore,SEPCO,37.9,1.0,0
+Sindh,Khairpur,SEPCO,37.9,1.0,0
+Sindh,Larkana,SEPCO,37.9,1.0,0
+Sindh,Matiari,HESCO,30.63,1.0,0
+Sindh,Mirpur Khas,HESCO,30.63,1.0,0
+Sindh,Naushahro Feroze,SEPCO,37.9,1.0,0
+Sindh,Sanghar,HESCO,30.63,1.0,0
+Sindh,Shaheed Benazirabad,HESCO,30.63,1.0,1
+Sindh,Shikarpur,SEPCO,37.9,1.0,0
+Sindh,Sujawal,HESCO,30.63,1.0,0
+Sindh,Sukkur,SEPCO,37.9,1.0,0
+Sindh,Tando Allahyar,HESCO,30.63,1.0,0
+Sindh,Tando Muhammad Khan,HESCO,30.63,1.0,0
+Sindh,Tharparkar,HESCO,30.63,1.0,0
+Sindh,Thatta,HESCO,30.63,1.0,0
+Sindh,Umer Kot,HESCO,30.63,1.0,0

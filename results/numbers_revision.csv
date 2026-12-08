@@ -1,0 +1,142 @@
+key,what,value,source
+flow_all,Births in MICS6 birth histories,"401,088",25_revision.do
+flow_window,Born 1997-2018,"366,789",25_revision.do
+flow_expo,and complete exposure window,"364,492",25_revision.do
+flow_out,"and outcome observed (not censored, age at death known)","362,994",25_revision.do
+flow_nn,and electricity status known (neonatal sample),"362,743",25_revision.do
+main_nn_b,Main neonatal (corrected censoring): coefficient,0.166,25_revision.do
+main_nn_se,Main neonatal (corrected censoring): SE,0.145,25_revision.do
+main_nn_p,Main neonatal (corrected censoring): p,0.255,25_revision.do
+main_nn_N,Main neonatal (corrected censoring): N,"345,326",25_revision.do
+main_inf_b,Main infant (corrected censoring): coefficient,0.163,25_revision.do
+main_inf_se,Main infant (corrected censoring): SE,0.198,25_revision.do
+main_inf_p,Main infant (corrected censoring): p,0.414,25_revision.do
+main_inf_N,Main infant (corrected censoring): N,"330,639",25_revision.do
+tw_nn_b,"Two-way clustered (district, birth year) neonatal: coefficient",0.166,25_revision.do
+tw_nn_se,"Two-way clustered (district, birth year) neonatal: SE",0.139,25_revision.do
+tw_nn_p,"Two-way clustered (district, birth year) neonatal: p",0.245,25_revision.do
+tw_nn_N,"Two-way clustered (district, birth year) neonatal: N","345,326",25_revision.do
+bin_nn_b,"Binary Grid x crisis neonatal (per 1,000): coefficient",4.233,25_revision.do
+bin_nn_se,"Binary Grid x crisis neonatal (per 1,000): SE",3.642,25_revision.do
+bin_nn_p,"Binary Grid x crisis neonatal (per 1,000): p",0.247,25_revision.do
+bin_nn_N,"Binary Grid x crisis neonatal (per 1,000): N","293,889",25_revision.do
+bin_nn_lo,Binary crisis CI low,-3.0,25_revision.do
+bin_nn_hi,Binary crisis CI high,11.4,25_revision.do
+bin_inf_b,"Binary Grid x crisis infant (per 1,000): coefficient",4.079,25_revision.do
+bin_inf_se,"Binary Grid x crisis infant (per 1,000): SE",5.034,25_revision.do
+bin_inf_p,"Binary Grid x crisis infant (per 1,000): p",0.419,25_revision.do
+bin_inf_N,"Binary Grid x crisis infant (per 1,000): N","279,145",25_revision.do
+bin_inf_lo,Binary crisis infant CI low,-5.9,25_revision.do
+bin_inf_hi,Binary crisis infant CI high,14.0,25_revision.do
+crude_nn,Crude DiD neonatal (grid crisis-pre minus non-grid crisis-pre),-3.1,25_revision.do
+ym_nn_b,Year-month FE + grid x birth-month FE neonatal: coefficient,0.132,25_revision.do
+ym_nn_se,Year-month FE + grid x birth-month FE neonatal: SE,0.147,25_revision.do
+ym_nn_p,Year-month FE + grid x birth-month FE neonatal: p,0.370,25_revision.do
+ym_nn_N,Year-month FE + grid x birth-month FE neonatal: N,"345,326",25_revision.do
+gtr_nn_b,With grid-specific linear trend neonatal: coefficient,0.183,25_revision.do
+gtr_nn_se,With grid-specific linear trend neonatal: SE,0.232,25_revision.do
+gtr_nn_p,With grid-specific linear trend neonatal: p,0.432,25_revision.do
+gtr_nn_N,With grid-specific linear trend neonatal: N,"345,326",25_revision.do
+gpt_nn_b,With grid x province linear trends neonatal: coefficient,0.166,25_revision.do
+gpt_nn_se,With grid x province linear trends neonatal: SE,0.229,25_revision.do
+gpt_nn_p,With grid x province linear trends neonatal: p,0.469,25_revision.do
+gpt_nn_N,With grid x province linear trends neonatal: N,"345,326",25_revision.do
+edu_nn_b,With grid x mother's education x birth-year FE neonatal: coefficient,0.776,25_revision.do
+edu_nn_se,With grid x mother's education x birth-year FE neonatal: SE,0.537,25_revision.do
+edu_nn_p,With grid x mother's education x birth-year FE neonatal: p,0.151,25_revision.do
+edu_nn_N,With grid x mother's education x birth-year FE neonatal: N,"345,320",25_revision.do
+urb_nn_b,With district x urban x birth-year FE neonatal: coefficient,0.169,25_revision.do
+urb_nn_se,With district x urban x birth-year FE neonatal: SE,0.148,25_revision.do
+urb_nn_p,With district x urban x birth-year FE neonatal: p,0.256,25_revision.do
+urb_nn_N,With district x urban x birth-year FE neonatal: N,"345,294",25_revision.do
+from2000_nn_b,Births 2000-2018 only neonatal: coefficient,0.148,25_revision.do
+from2000_nn_se,Births 2000-2018 only neonatal: SE,0.145,25_revision.do
+from2000_nn_p,Births 2000-2018 only neonatal: p,0.307,25_revision.do
+from2000_nn_N,Births 2000-2018 only neonatal: N,"323,826",25_revision.do
+from2002_nn_b,Births 2002-2018 only neonatal: coefficient,0.077,25_revision.do
+from2002_nn_se,Births 2002-2018 only neonatal: SE,0.149,25_revision.do
+from2002_nn_p,Births 2002-2018 only neonatal: p,0.608,25_revision.do
+from2002_nn_N,Births 2002-2018 only neonatal: N,"301,521",25_revision.do
+fake_nn_b,Placebo break 2001 (births 1997-2005) neonatal: coefficient,3.206,25_revision.do
+fake_nn_se,Placebo break 2001 (births 1997-2005) neonatal: SE,4.661,25_revision.do
+fake_nn_p,Placebo break 2001 (births 1997-2005) neonatal: p,0.493,25_revision.do
+fake_nn_N,Placebo break 2001 (births 1997-2005) neonatal: N,"83,211",25_revision.do
+hiel_nn_b,Districts >=90% electrified in 2004-05 neonatal: coefficient,0.677,25_revision.do
+hiel_nn_se,Districts >=90% electrified in 2004-05 neonatal: SE,0.314,25_revision.do
+hiel_nn_p,Districts >=90% electrified in 2004-05 neonatal: p,0.037,25_revision.do
+hiel_nn_N,Districts >=90% electrified in 2004-05 neonatal: N,"125,500",25_revision.do
+urban_nn_b,Urban households only neonatal: coefficient,0.675,25_revision.do
+urban_nn_se,Urban households only neonatal: SE,0.448,25_revision.do
+urban_nn_p,Urban households only neonatal: p,0.135,25_revision.do
+urban_nn_N,Urban households only neonatal: N,"86,524",25_revision.do
+noof_nn_b,Grid vs no electricity neonatal: coefficient,0.272,25_revision.do
+noof_nn_se,Grid vs no electricity neonatal: SE,0.211,25_revision.do
+noof_nn_p,Grid vs no electricity neonatal: p,0.200,25_revision.do
+noof_nn_N,Grid vs no electricity neonatal: N,"316,267",25_revision.do
+noof_inf_b,Grid vs no electricity infant: coefficient,0.222,25_revision.do
+noof_inf_se,Grid vs no electricity infant: SE,0.298,25_revision.do
+noof_inf_p,Grid vs no electricity infant: p,0.458,25_revision.do
+noof_inf_N,Grid vs no electricity infant: N,"302,279",25_revision.do
+nn30_b,Neonatal 0-30 days (DHS/MICS definition): coefficient,0.176,25_revision.do
+nn30_se,Neonatal 0-30 days (DHS/MICS definition): SE,0.143,25_revision.do
+nn30_p,Neonatal 0-30 days (DHS/MICS definition): p,0.220,25_revision.do
+nn30_N,Neonatal 0-30 days (DHS/MICS definition): N,"345,326",25_revision.do
+enn_b,Early neonatal 0-6 days: coefficient,0.168,25_revision.do
+enn_se,Early neonatal 0-6 days: SE,0.115,25_revision.do
+enn_p,Early neonatal 0-6 days: p,0.148,25_revision.do
+enn_N,Early neonatal 0-6 days: N,"345,326",25_revision.do
+spacing_b,Months to next birth on Grid x SF: coefficient,0.056,25_revision.do
+spacing_se,Months to next birth on Grid x SF: SE,0.020,25_revision.do
+spacing_p,Months to next birth on Grid x SF: p,0.006,25_revision.do
+spacing_N,Months to next birth on Grid x SF: N,"243,047",25_revision.do
+nolast_nn_b,Dropping each mother's last birth neonatal: coefficient,0.176,25_revision.do
+nolast_nn_se,Dropping each mother's last birth neonatal: SE,0.171,25_revision.do
+nolast_nn_p,Dropping each mother's last birth neonatal: p,0.307,25_revision.do
+nolast_nn_N,Dropping each mother's last birth neonatal: N,"243,047",25_revision.do
+prov_Punjab_b,Province Punjab only neonatal: coefficient,0.450,25_revision.do
+prov_Punjab_se,Province Punjab only neonatal: SE,0.448,25_revision.do
+prov_Punjab_p,Province Punjab only neonatal: p,0.322,25_revision.do
+prov_Punjab_N,Province Punjab only neonatal: N,"133,879",25_revision.do
+loo_Punjab_b,Leaving out Punjab neonatal: coefficient,0.078,25_revision.do
+loo_Punjab_se,Leaving out Punjab neonatal: SE,0.132,25_revision.do
+loo_Punjab_p,Leaving out Punjab neonatal: p,0.559,25_revision.do
+loo_Punjab_N,Leaving out Punjab neonatal: N,"211,447",25_revision.do
+prov_Sindh_b,Province Sindh only neonatal: coefficient,0.091,25_revision.do
+prov_Sindh_se,Province Sindh only neonatal: SE,0.279,25_revision.do
+prov_Sindh_p,Province Sindh only neonatal: p,0.748,25_revision.do
+prov_Sindh_N,Province Sindh only neonatal: N,"56,921",25_revision.do
+loo_Sindh_b,Leaving out Sindh neonatal: coefficient,0.188,25_revision.do
+loo_Sindh_se,Leaving out Sindh neonatal: SE,0.169,25_revision.do
+loo_Sindh_p,Leaving out Sindh neonatal: p,0.267,25_revision.do
+loo_Sindh_N,Leaving out Sindh neonatal: N,"288,405",25_revision.do
+prov_KP_b,Province KP only neonatal: coefficient,0.225,25_revision.do
+prov_KP_se,Province KP only neonatal: SE,0.181,25_revision.do
+prov_KP_p,Province KP only neonatal: p,0.222,25_revision.do
+prov_KP_N,Province KP only neonatal: N,"82,306",25_revision.do
+loo_KP_b,Leaving out KP neonatal: coefficient,0.127,25_revision.do
+loo_KP_se,Leaving out KP neonatal: SE,0.198,25_revision.do
+loo_KP_p,Leaving out KP neonatal: p,0.522,25_revision.do
+loo_KP_N,Leaving out KP neonatal: N,"263,020",25_revision.do
+prov_Balochistan_b,Province Balochistan only neonatal: coefficient,-0.142,25_revision.do
+prov_Balochistan_se,Province Balochistan only neonatal: SE,0.256,25_revision.do
+prov_Balochistan_p,Province Balochistan only neonatal: p,0.582,25_revision.do
+prov_Balochistan_N,Province Balochistan only neonatal: N,"72,220",25_revision.do
+loo_Balochistan_b,Leaving out Balochistan neonatal: coefficient,0.265,25_revision.do
+loo_Balochistan_se,Leaving out Balochistan neonatal: SE,0.173,25_revision.do
+loo_Balochistan_p,Leaving out Balochistan neonatal: p,0.128,25_revision.do
+loo_Balochistan_N,Leaving out Balochistan neonatal: N,"273,106",25_revision.do
+srb,Sex ratio at birth in sample (males per 100 females),109.6,25_revision.do
+fem_g0_d0,"Share female, grid=0, died=0",46.9,25_revision.do
+fem_g0_d1,"Share female, grid=0, died=1",45.4,25_revision.do
+fem_g1_d0,"Share female, grid=1, died=0",48.0,25_revision.do
+fem_g1_d1,"Share female, grid=1, died=1",46.3,25_revision.do
+balfem_alive_b,Female on Grid x SF among survivors: coefficient,-0.001,25_revision.do
+balfem_alive_se,Female on Grid x SF among survivors: SE,0.000,25_revision.do
+balfem_alive_p,Female on Grid x SF among survivors: p,0.016,25_revision.do
+balfem_alive_N,Female on Grid x SF among survivors: N,"323,365",25_revision.do
+balfem_dead_b,Female on Grid x SF among dead children: coefficient,0.003,25_revision.do
+balfem_dead_se,Female on Grid x SF among dead children: SE,0.004,25_revision.do
+balfem_dead_p,Female on Grid x SF among dead children: p,0.422,25_revision.do
+balfem_dead_N,Female on Grid x SF among dead children: N,"9,139",25_revision.do
+idmoth_ng,Unconnected mothers with births pre-2005 and 2008+,"4,162",25_revision.do
+idmoth_g,Connected mothers with births pre-2005 and 2008+,"21,466",25_revision.do

@@ -1,0 +1,142 @@
+key,what,value,source
+births_total,All births in MICS6 birth histories,"401,088",births_mics6.dta
+births_nn,Births in neonatal analysis sample (1997-2018),"362,743",births_analysis.dta
+births_inf,Births in infant analysis sample,"347,993",births_analysis.dta
+mothers_nn,Mothers in neonatal sample,"104,789",births_analysis.dta
+districts,Harmonized districts in sample,126,births_analysis.dta
+births_nn_Punjab,"Neonatal-sample births, Punjab","141,099",births_analysis.dta
+births_nn_Sindh,"Neonatal-sample births, Sindh","60,157",births_analysis.dta
+births_nn_KP,"Neonatal-sample births, KP","86,020",births_analysis.dta
+births_nn_Balochistan,"Neonatal-sample births, Balochistan","75,467",births_analysis.dta
+share_grid,Share of sample births in grid-connected households,83.5,births_analysis.dta
+share_offgrid,Share in off-grid households,8.4,births_analysis.dta
+share_noelec,Share in households without electricity,8.2,births_analysis.dta
+mean_nn1000,Mean nn1000 in sample,31.3,births_analysis.dta
+mean_inf1000,Mean inf1000 in sample,48.0,births_analysis.dta
+sf_pre,"Mean shortfall pp, neonatal window, births 1997-2004",1.2,births_analysis.dta
+sf_crisis,"Mean shortfall pp, neonatal window, births 2008-2017",22.5,births_analysis.dta
+b_nn,"Main: Grid x shortfall per pp, nn1000",0.166,15_numbers.do reghdfe mother FE
+se_nn,Main: SE,0.145,15_numbers.do
+p_nn,Main: p-value,0.255,15_numbers.do
+N_nn,Main: births used (singletons dropped),"345,326",15_numbers.do
+jump_nn,"Effect of crisis jump (per 1,000)",3.6,15_numbers.do lincom
+jumplo_nn,Crisis jump 95% CI low,-2.6,15_numbers.do lincom
+jumphi_nn,Crisis jump 95% CI high,9.7,15_numbers.do lincom
+jumppct_nn,Crisis jump as % of mean,11,15_numbers.do
+jumphipct_nn,CI upper bound as % of mean,31,15_numbers.do
+mde_nn,"MDE (80% power, 5% two-sided) per 1,000",8.8,15_numbers.do
+mdepct_nn,MDE as % of mean,28,15_numbers.do
+wcb_nn,"Wild cluster bootstrap p (Rademacher, 999 reps, FWL residuals)",0.242,15_numbers.do boottest
+bols_nn,No mother FE: Grid x shortfall,0.251,15_numbers.do
+seols_nn,No mother FE: SE,0.129,15_numbers.do
+pols_nn,No mother FE: p,0.053,15_numbers.do
+bgrid_nn,No mother FE: grid main effect,-8.39,15_numbers.do
+segrid_nn,No mother FE: grid main effect SE,2.53,15_numbers.do
+b_inf,"Main: Grid x shortfall per pp, inf1000",0.163,15_numbers.do reghdfe mother FE
+se_inf,Main: SE,0.198,15_numbers.do
+p_inf,Main: p-value,0.414,15_numbers.do
+N_inf,Main: births used (singletons dropped),"330,639",15_numbers.do
+jump_inf,"Effect of crisis jump (per 1,000)",3.5,15_numbers.do lincom
+jumplo_inf,Crisis jump 95% CI low,-4.9,15_numbers.do lincom
+jumphi_inf,Crisis jump 95% CI high,11.9,15_numbers.do lincom
+jumppct_inf,Crisis jump as % of mean,7,15_numbers.do
+jumphipct_inf,CI upper bound as % of mean,24,15_numbers.do
+mde_inf,"MDE (80% power, 5% two-sided) per 1,000",12.0,15_numbers.do
+mdepct_inf,MDE as % of mean,25,15_numbers.do
+wcb_inf,"Wild cluster bootstrap p (Rademacher, 999 reps, FWL residuals)",0.400,15_numbers.do boottest
+bols_inf,No mother FE: Grid x shortfall,0.352,15_numbers.do
+seols_inf,No mother FE: SE,0.170,15_numbers.do
+pols_inf,No mother FE: p,0.040,15_numbers.do
+bgrid_inf,No mother FE: grid main effect,-13.75,15_numbers.do
+segrid_inf,No mother FE: grid main effect SE,3.49,15_numbers.do
+r_no_offgrid_nn,Robustness no_offgrid: coefficient,0.272,15_numbers.do
+rse_no_offgrid_nn,Robustness no_offgrid: SE,0.211,15_numbers.do
+rN_no_offgrid_nn,Robustness no_offgrid: N,"316,267",15_numbers.do
+r_no_karachi_nn,Robustness no_karachi: coefficient,0.160,15_numbers.do
+rse_no_karachi_nn,Robustness no_karachi: SE,0.147,15_numbers.do
+rN_no_karachi_nn,Robustness no_karachi: N,"333,091",15_numbers.do
+r_after_move_nn,Robustness after_move: coefficient,0.188,15_numbers.do
+rse_after_move_nn,Robustness after_move: SE,0.201,15_numbers.do
+rN_after_move_nn,Robustness after_move: N,"238,177",15_numbers.do
+r_recent15_nn,Robustness recent15: coefficient,0.055,15_numbers.do
+rse_recent15_nn,Robustness recent15: SE,0.181,15_numbers.do
+rN_recent15_nn,Robustness recent15: N,"277,074",15_numbers.do
+r_no_imputed_nn,Robustness no_imputed: coefficient,0.229,15_numbers.do
+rse_no_imputed_nn,Robustness no_imputed: SE,0.132,15_numbers.do
+rN_no_imputed_nn,Robustness no_imputed: N,"331,729",15_numbers.do
+r_weighted_nn,Robustness weighted: coefficient,0.121,15_numbers.do
+rse_weighted_nn,Robustness weighted: SE,0.163,15_numbers.do
+rN_weighted_nn,Robustness weighted: N,"345,326",15_numbers.do
+r_monthly_nn,Robustness monthly: coefficient,0.039,15_numbers.do
+rse_monthly_nn,Robustness monthly: SE,0.129,15_numbers.do
+rN_monthly_nn,Robustness monthly: N,"319,918",15_numbers.do
+plb_nn,Placebo off-grid x shortfall,0.469,15_numbers.do
+plse_nn,Placebo SE,0.252,15_numbers.do
+plp_nn,Placebo p,0.066,15_numbers.do
+plN_nn,Placebo N,"57,323",15_numbers.do
+h_hot_birth_nn,Heterogeneity hot_birth: interaction,0.098,15_numbers.do
+hse_hot_birth_nn,Heterogeneity hot_birth: interaction SE,0.203,15_numbers.do
+hm_hot_birth_nn,Heterogeneity hot_birth: main term,0.134,15_numbers.do
+hmse_hot_birth_nn,Heterogeneity hot_birth: main term SE,0.167,15_numbers.do
+h_poor_nn,Heterogeneity poor: interaction,-0.605,15_numbers.do
+hse_poor_nn,Heterogeneity poor: interaction SE,0.300,15_numbers.do
+hm_poor_nn,Heterogeneity poor: main term,0.610,15_numbers.do
+hmse_poor_nn,Heterogeneity poor: main term SE,0.299,15_numbers.do
+r_no_offgrid_inf,Robustness no_offgrid: coefficient,0.222,15_numbers.do
+rse_no_offgrid_inf,Robustness no_offgrid: SE,0.298,15_numbers.do
+rN_no_offgrid_inf,Robustness no_offgrid: N,"302,279",15_numbers.do
+r_no_karachi_inf,Robustness no_karachi: coefficient,0.153,15_numbers.do
+rse_no_karachi_inf,Robustness no_karachi: SE,0.200,15_numbers.do
+rN_no_karachi_inf,Robustness no_karachi: N,"319,002",15_numbers.do
+r_after_move_inf,Robustness after_move: coefficient,0.166,15_numbers.do
+rse_after_move_inf,Robustness after_move: SE,0.303,15_numbers.do
+rN_after_move_inf,Robustness after_move: N,"226,322",15_numbers.do
+r_recent15_inf,Robustness recent15: coefficient,0.171,15_numbers.do
+rse_recent15_inf,Robustness recent15: SE,0.233,15_numbers.do
+rN_recent15_inf,Robustness recent15: N,"262,377",15_numbers.do
+r_no_imputed_inf,Robustness no_imputed: coefficient,0.235,15_numbers.do
+rse_no_imputed_inf,Robustness no_imputed: SE,0.201,15_numbers.do
+rN_no_imputed_inf,Robustness no_imputed: N,"317,266",15_numbers.do
+r_weighted_inf,Robustness weighted: coefficient,0.053,15_numbers.do
+rse_weighted_inf,Robustness weighted: SE,0.236,15_numbers.do
+rN_weighted_inf,Robustness weighted: N,"330,639",15_numbers.do
+r_monthly_inf,Robustness monthly: coefficient,0.090,15_numbers.do
+rse_monthly_inf,Robustness monthly: SE,0.183,15_numbers.do
+rN_monthly_inf,Robustness monthly: N,"305,224",15_numbers.do
+plb_inf,Placebo off-grid x shortfall,0.282,15_numbers.do
+plse_inf,Placebo SE,0.297,15_numbers.do
+plp_inf,Placebo p,0.344,15_numbers.do
+plN_inf,Placebo N,"55,463",15_numbers.do
+h_hot_birth_inf,Heterogeneity hot_birth: interaction,0.011,15_numbers.do
+hse_hot_birth_inf,Heterogeneity hot_birth: interaction SE,0.244,15_numbers.do
+hm_hot_birth_inf,Heterogeneity hot_birth: main term,0.155,15_numbers.do
+hmse_hot_birth_inf,Heterogeneity hot_birth: main term SE,0.206,15_numbers.do
+h_poor_inf,Heterogeneity poor: interaction,-0.070,15_numbers.do
+hse_poor_inf,Heterogeneity poor: interaction SE,0.527,15_numbers.do
+hm_poor_inf,Heterogeneity poor: main term,0.100,15_numbers.do
+hmse_poor_inf,Heterogeneity poor: main term SE,0.515,15_numbers.do
+bal_female,Balance female on Grid x shortfall (per pp),-0.00103,15_numbers.do
+balse_female,Balance female SE,0.00042,15_numbers.do
+balp_female,Balance female p,0.014,15_numbers.do
+baljump_female,Balance female: implied change over crisis jump (pp),-2.2,15_numbers.do
+bal_multiple,Balance multiple on Grid x shortfall (per pp),0.00024,15_numbers.do
+balse_multiple,Balance multiple SE,0.00011,15_numbers.do
+balp_multiple,Balance multiple p,0.035,15_numbers.do
+baljump_multiple,Balance multiple: implied change over crisis jump (pp),0.5,15_numbers.do
+es_pre_nn1000,Binned event study: pre-trend p (1997-2002 vs 2003-05),0.47,13_eventstudy.do
+esy_pre_nn1000,Yearly event study: pre-trend p (1997-2003),0.064,13_eventstudy.do
+es_pre_inf1000,Binned event study: pre-trend p (1997-2002 vs 2003-05),0.79,13_eventstudy.do
+esy_pre_inf1000,Yearly event study: pre-trend p (1997-2003),0.114,13_eventstudy.do
+sf_fy2004,NTDC shortfall share FY2004-5,1.7,shortfall_annual.csv
+sf_fy2005,NTDC shortfall share FY2005-6,5.6,shortfall_annual.csv
+sf_fy2006,NTDC shortfall share FY2006-7,13.8,shortfall_annual.csv
+sf_fy2007,NTDC shortfall share FY2007-8,18.7,shortfall_annual.csv
+sf_fy2008,NTDC shortfall share FY2008-9,21.3,shortfall_annual.csv
+sf_fy2009,NTDC shortfall share FY2009-10,22.5,shortfall_annual.csv
+sf_fy2014,NTDC shortfall share FY2014-15,25.2,shortfall_annual.csv
+sf_fy2015,NTDC shortfall share FY2015-16,25.6,shortfall_annual.csv
+sf_fy2016,NTDC shortfall share FY2016-17,26.0,shortfall_annual.csv
+sf_fy2017,NTDC shortfall share FY2017-18,22.2,shortfall_annual.csv
+sf_fy2018,NTDC shortfall share FY2018-19,17.2,shortfall_annual.csv
+sf_fy2019,NTDC shortfall share FY2019-20,13.5,shortfall_annual.csv
+sfmw_fy2016,NTDC shortfall MW FY2016-17,"6,697",shortfall_annual.csv

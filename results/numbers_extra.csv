@@ -1,0 +1,52 @@
+key,what,value,source
+nl_ln_b,Lights: ln(sum DN) on Elec_pre x shortfall,-0.0211,16_numbers_extra.do
+nl_ln_se,Lights ln SE,0.0212,16_numbers_extra.do
+nl_N,Lights district-years,"2,737",16_numbers_extra.do
+nl_D,Lights districts,119,16_numbers_extra.do
+nl_lit_b,Lights: lit share on Elec_pre x shortfall,-0.0080,16_numbers_extra.do
+nl_lit_se,Lights lit share SE,0.0017,16_numbers_extra.do
+nl_lit_p,Lights lit share p,0.000,16_numbers_extra.do
+nl_pretrend_b,Lights pre-2006 trend: Elec_pre x year,-0.1333,16_numbers_extra.do
+nl_pretrend_p,Lights pre-2006 trend p,0.013,16_numbers_extra.do
+ch_haz_b,Children haz: Elec x SF1000 (per pp),0.0064,10_children.do
+ch_haz_se,Children haz SE,0.0158,10_children.do
+ch_haz_N,Children haz N,"223,701",10_children.do
+ch_haz_mean,Children haz mean,-1.598,10_children.do
+ch_stunted_b,Children stunted: Elec x SF1000 (per pp),-0.0042,10_children.do
+ch_stunted_se,Children stunted SE,0.0038,10_children.do
+ch_stunted_N,Children stunted N,"223,701",10_children.do
+ch_stunted_mean,Children stunted mean,0.390,10_children.do
+ch_whz_b,Children whz: Elec x SF1000 (per pp),0.0085,10_children.do
+ch_whz_se,Children whz SE,0.0109,10_children.do
+ch_whz_N,Children whz N,"225,979",10_children.do
+ch_whz_mean,Children whz mean,-0.621,10_children.do
+ch_diarrhoea_b,Children diarrhoea: Elec x SF1000 (per pp),-0.0008,10_children.do
+ch_diarrhoea_se,Children diarrhoea SE,0.0018,10_children.do
+ch_diarrhoea_N,Children diarrhoea N,"247,495",10_children.do
+ch_diarrhoea_mean,Children diarrhoea mean,0.181,10_children.do
+ch_total,"Children under 5, nine MICS rounds","265,811",children_mics.dta
+ch_sf_sd,"SD of first-1,000-day shortfall exposure",2.4,10_children.do
+pslm_n_children,PSLM children records,"481,141",pslm_children.csv
+m_bcg_b,PSLM bcg: Grid x SF3 (per pp),-0.0023,16_numbers_extra.do
+m_bcg_se,PSLM bcg SE,0.0008,16_numbers_extra.do
+m_bcg_p,PSLM bcg p,0.006,16_numbers_extra.do
+m_measles_b,PSLM measles: Grid x SF3 (per pp),-0.0024,16_numbers_extra.do
+m_measles_se,PSLM measles SE,0.0013,16_numbers_extra.do
+m_measles_p,PSLM measles p,0.060,16_numbers_extra.do
+m_diarr_b,PSLM diarr: Grid x SF3 (per pp),0.0002,16_numbers_extra.do
+m_diarr_se,PSLM diarr SE,0.0005,16_numbers_extra.do
+m_diarr_p,PSLM diarr p,0.660,16_numbers_extra.do
+pslm_n_women,PSLM women records,"250,162",pslm_women.csv
+m_prenatal_b,PSLM prenatal: Grid x SF3 (per pp),-0.0034,16_numbers_extra.do
+m_prenatal_se,PSLM prenatal SE,0.0009,16_numbers_extra.do
+m_prenatal_p,PSLM prenatal p,0.000,16_numbers_extra.do
+m_facility_b,PSLM facility: Grid x SF3 (per pp),-0.0002,16_numbers_extra.do
+m_facility_se,PSLM facility SE,0.0007,16_numbers_extra.do
+m_facility_p,PSLM facility p,0.811,16_numbers_extra.do
+m_skilled_b,PSLM skilled: Grid x SF3 (per pp),-0.0008,16_numbers_extra.do
+m_skilled_se,PSLM skilled SE,0.0006,16_numbers_extra.do
+m_skilled_p,PSLM skilled p,0.210,16_numbers_extra.do
+m_bcg_2020,PSLM bcg: grid gap 2019-20 vs 2004-05 (pp),-11.8,16_numbers_extra.do
+m_bcg_2015,PSLM bcg: grid gap 2014-15 vs 2004-05 (pp),-5.5,16_numbers_extra.do
+m_prenatal_2020,PSLM prenatal: grid gap 2019-20 vs 2004-05 (pp),-11.9,16_numbers_extra.do
+m_prenatal_2015,PSLM prenatal: grid gap 2014-15 vs 2004-05 (pp),-4.3,16_numbers_extra.do
