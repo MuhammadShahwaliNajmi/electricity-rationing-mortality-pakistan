@@ -1,0 +1,11 @@
+key,what,value,source
+r2h_nb24,"Next birth within 24 months, grid x shortfall",-0.00225 (0.00042),47
+r2h_nb24_p,p,0.000,47
+r2h_nb24_N,N,"312,698",47
+r2h_nb24_mean,Mean,0.366,47
+r2h_nb24_jump,"Crisis effect, percentage points",-4.8,47
+r2h_nb36,"Next birth within 36 months, grid x shortfall",-0.00323 (0.00052),47
+r2h_nb36_p,p,0.000,47
+r2h_nb36_N,N,"290,533",47
+r2h_nb36_mean,Mean,0.625,47
+r2h_nb36_jump,"Crisis effect, percentage points",-6.9,47

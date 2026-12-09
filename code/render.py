@@ -16,7 +16,7 @@ PAPER = ROOT / "Paper_v2"
 REGS = ["numbers.csv", "numbers_extra.csv", "numbers_means.csv", "numbers_revision.csv", "numbers_heat.csv",
         "numbers_pslm.csv", "numbers_hiel.csv", "numbers_disco.csv", "numbers_fig.csv",
         "numbers_round2a.csv", "numbers_round2b.csv", "numbers_round2c.csv", "numbers_round2d.csv",
-        "numbers_round2e.csv", "numbers_round2f.csv", "numbers_series.csv", "numbers_heatpap.csv", "numbers_round2g.csv", "numbers_pdhs.csv", "numbers_pdhs_build.csv", "numbers_omission.csv"]
+        "numbers_round2e.csv", "numbers_round2f.csv", "numbers_series.csv", "numbers_heatpap.csv", "numbers_round2g.csv", "numbers_pdhs.csv", "numbers_pdhs_build.csv", "numbers_omission.csv", "numbers_round2h.csv", "numbers_round2h_hot.csv"]
 
 num = {}
 for f in REGS:
@@ -42,6 +42,12 @@ def bs(key):
     return f"{v(key + '_b')} ({v(key + '_se')})"
 
 # ---------- Table 1 ----------
+_qd = list(csv.DictReader(open(OUT / "rev_quality_deaths.csv", newline="")))
+share_late = {}
+for _g in ["0", "1"]:
+    _tot = sum(float(r["births"]) for r in _qd if r["grid"] == _g)
+    _late = sum(float(r["births"]) for r in _qd if r["grid"] == _g and r["period3"] == "3")
+    share_late[_g] = f"{100 * _late / _tot:.1f}"
 g = {r["grid"]: r for r in csv.DictReader(open(OUT / "table1_by_grid.csv", newline=""))}
 tab1 = f"""Table 1: Births in the analysis sample, by household grid connection at interview
 
@@ -61,7 +67,7 @@ tab1 = f"""Table 1: Births in the analysis sample, by household grid connection 
 | Shortfall exposure, neonatal window (pp) | {T(f(g['0']['sf_nn_fy'], 1))} | {T(f(g['1']['sf_nn_fy'], 1))} |
 | Births | {T(f(g['0']['n'], 0))} | {T(f(g['1']['n'], 0))} |
 
-Notes: Births 1997-2018 in the neonatal analysis sample of the MICS6 full birth histories (Punjab 2017-18, Sindh 2018-19, Khyber Pakhtunkhwa 2019, Balochistan 2019-20). "Not grid-connected" combines off-grid households ({v('share_offgrid')}% of all births) and households without electricity ({v('share_noelec')}%). Unweighted means.
+Notes: Births 1997-2018 in the neonatal analysis sample of the MICS6 full birth histories (Punjab 2017-18, Sindh 2018-19, Khyber Pakhtunkhwa 2019, Balochistan 2019-20). "Not grid-connected" combines off-grid households ({v('share_offgrid')}% of all births) and households without electricity ({v('share_noelec')}%). The table covers all {v('flow_nn')} births with known electricity status ({T(f(g['0']['n'], 0))} + {T(f(g['1']['n'], 0))}); mother fixed effects then drop mothers with one birth, leaving {v('main_nn_N')} births in Table 2, column 2. Mean shortfall exposure is higher for unconnected births because a larger share of them were born in 2008-2018 ({T(share_late['0'])}% against {T(share_late['1'])}% of connected births; Appendix Table A.3). Unweighted means.
 """
 
 # ---------- Table 2 ----------
@@ -174,10 +180,10 @@ Notes: Event study with mother and district x birth-year fixed effects and bins 
 # ---------- Table 5: heterogeneity ----------
 rows5 = [
  ("A. Pre-specified", "", ""),
- ("Grid x shortfall x poorest two quintiles", f"{v('h_poor_nn')} ({v('hse_poor_nn')})", ""),
- ("  Effect among poorest two quintiles", v("r2b_het_poor_eff"), ""),
- ("  Effect among richer three quintiles", f"{v('hm_poor_nn')} ({v('hmse_poor_nn')})", ""),
- ("Grid x shortfall x hot birth month", f"{v('h_hot_birth_nn')} ({v('hse_hot_birth_nn')})", ""),
+ ("Grid x shortfall x poorest two quintiles", f"{v('h_poor_nn')} ({v('hse_poor_nn')})", v("r2b_het_poor_int_N")),
+ ("  Effect among poorest two quintiles", v("r2b_het_poor_eff"), v("r2b_het_poor_int_N")),
+ ("  Effect among richer three quintiles", f"{v('hm_poor_nn')} ({v('hmse_poor_nn')})", v("r2b_het_poor_int_N")),
+ ("Grid x shortfall x hot birth month", f"{v('h_hot_birth_nn')} ({v('hse_hot_birth_nn')})", v("r2h_hot_N")),
  ("B. Exploratory", "", ""),
  ("Grid x shortfall x pre-crisis refrigerator ownership (per SD)", v("r2d_app_fridge04"), v("r2d_app_fridge04_N")),
  ("Grid x shortfall x pre-crisis fan or cooler ownership (per SD)", v("r2d_app_fan04"), v("r2d_app_fan04_N")),
@@ -204,7 +210,7 @@ Notes: Panel A tests are from the research design document. Wealth is measured a
 # ---------- Table 6: secondary outcomes ----------
 tab6 = f"""Table A.1: Secondary outcomes (exploratory)
 
-| Outcome | Coefficient (SE) | With grid x province trends | Districts >= 90% electrified; with trends | Mean | Observations |
+| Outcome | Coefficient (SE) | With grid x province trends | Districts >= 90% electrified: without trends; with trends | Mean | Observations |
 |:--|--:|--:|--:|--:|--:|
 | Panel A. MICS children under 5: electricity x shortfall over first 1,000 days | | | | | |
 | Height-for-age z-score | {v('ch_haz_b')} ({v('ch_haz_se')}) | | | {v('ch_haz_mean')} | {v('ch_haz_N')} |
@@ -219,7 +225,7 @@ tab6 = f"""Table A.1: Secondary outcomes (exploratory)
 | Facility delivery, last birth | {v('m_facility_b')} ({v('m_facility_se')}) | {v('p_facility_trend')} | {v('r2f_facility_hi')}; {v('r2f_facility_hitr')} | {v('p_facility_mean')} | |
 | Doctor or nurse at delivery | {v('m_skilled_b')} ({v('m_skilled_se')}) | {v('p_skilled_trend')} | {v('r2f_skilled_hi')}; {v('r2f_skilled_hitr')} | {v('p_skilled_mean')} | |
 
-Notes: Panel A: nine MICS rounds 2010-2020; district x survey x birth-year, electricity x survey and age-in-months x survey fixed effects; electricity from any source because MICS4 and MICS5 do not separate grid from off-grid; Balochistan 2010 anthropometry excluded (about 31% of measured children fail WHO plausibility flags). Panel B: seven PSLM district rounds 2004-05 to 2019-20, a repeated cross-section; district x round and grid x province fixed effects; measles and diarrhoea from 2006-07; observations are records in the file. Standard errors clustered by district.
+Notes: Panel A: nine MICS rounds 2010-2020; district x survey x birth-year, electricity x survey and age-in-months x survey fixed effects; electricity from any source because MICS4 and MICS5 do not separate grid from off-grid; Balochistan 2010 anthropometry excluded (about 31% of measured children fail WHO plausibility flags). Panel B: seven PSLM district rounds 2004-05 to 2019-20, a repeated cross-section; the fourth column reports the estimate in districts at least 90% electrified in 2004-05 without grid x province trends, then with them; district x round and grid x province fixed effects; measles and diarrhoea from 2006-07; observations are records in the file. Standard errors clustered by district.
 """
 
 # ---------- Table 7: deaths ----------
@@ -234,7 +240,7 @@ tab7 = f"""Table 6: Implied neonatal deaths and their value
 | Value, VSL = 100 x income per head | {v('r2c_w_pt_v100')} | {v('r2c_w_ub_v100')} | {v('r2c_w_mde_v100')} |
 | Value, US VSL, income elasticity 1.5 | {v('r2c_w_pt_vus')} | {v('r2c_w_ub_vus')} | {v('r2c_w_mde_vus')} |
 
-Notes: Deaths per year = effect per 1,000 x {v('r2c_w_births')} million births (Pakistan, 2015) x {v('share_grid')}% of births in grid-connected households. Values use the three default rules of Robinson, Hammitt and O'Keeffe (2019) with gross national income per head of {v('r2c_w_gni')} international dollars (2015, PPP) and, for the third rule, a US value of $9.4 million and US income per head of $57,900 (2015). Values are per year, undiscounted, and treat a neonatal death like any other death. Shares divide by the MICS neonatal mortality rate of connected households, which understates true mortality (Section 3.1), so they overstate the share of all neonatal deaths.
+Notes: Deaths per year = effect per 1,000 x {v('r2c_w_births')} million births (Pakistan, 2015) x {v('share_grid')}% of births in grid-connected households. Values use the three default rules of Robinson, Hammitt and O'Keeffe (2019) with gross national income per head of {v('r2c_w_gni')} international dollars (2015, PPP) and, for the third rule, a US value of $9.4 million and US income per head of $57,900 (2015). Values are per year, undiscounted, and treat a neonatal death like any other death. Shares divide by the MICS neonatal mortality rate of connected households, which understates true mortality (Section 4.1), so they overstate the share of all neonatal deaths.
 """
 
 
@@ -309,7 +315,7 @@ plan = [
  ("Design document", "Connected x urban x year controls", "Reported as district x urban x year", "Table 4"),
  ("Design document", "Births within 10 years of interview", "Reported (15 years also shown)", "Table 4"),
  ("Design document", "Restrict to mothers whose earliest birth predates the crisis", "Reported", "Table 4"),
- ("Design document", "Selective fertility", "Spacing and last-birth checks reported; probability of a further birth not estimated", "Section 6.6"),
+ ("Design document", "Selective fertility", "Reported: spacing, probability of a further birth within 24 and 36 months, and last-birth check", "Section 6.6"),
  ("Design document", "Sex ratio as a placebo outcome", "Reported as balance by survival status", "Section 6.6"),
  ("Design document", "Dropping Karachi and Lahore", "Reported", "Table 4"),
  ("Design document", "Exposure windows of 6, 9 and 12 months", "Reported", "Table 4"),
@@ -521,7 +527,7 @@ def audit(s, unused):
     allow = {str(y) for y in range(1990, 2031)} | {str(i) for i in range(0, 13)} | {
         "15", "20", "24", "28", "30", "31", "38", "39", "42", "49", "45", "40", "54792", "1,000", "100", "100,000",
         "156", "1000", "999", "80", "85", "90", "95", "5", "0.13", "0.18", "2.10.5", "1-2", "13", "256",
-        "0.24", "21.3", "22", "160", "1.5", "50", "54", "55", "0.5", "2.80", "9.4", "57,900", "270", "29", "32117", "0.07", "0.09", "0.12", "9,999", "26020306", "0.001", "60", "65"}
+        "0.24", "21.3", "22", "160", "1.5", "50", "54", "55", "0.5", "2.80", "9.4", "57,900", "270", "29", "32117", "0.07", "0.09", "0.12", "9,999", "26020306", "0.001", "60", "65", "24", "36", "1997-2002"}
     orphans = sorted({t.rstrip(".,") for t in toks} - pool - allow)
     rep.append(f"orphan numeric tokens: {orphans}")
     rep.append(f"unused bibliography entries: {unused}")
