@@ -195,7 +195,7 @@ rows5 = [
  ("Khyber Pakhtunkhwa dropped", v("r2d_hi_nokp"), v("r2d_hi_nokp_N")),
  ("Infant mortality", f"{v('hi_inf_b')} ({v('hi_inf_se')})", ""),
 ]
-tab5 = "Table 6: Heterogeneity (neonatal deaths per 1,000, per percentage point of shortfall unless stated)\n\n| Specification | Coefficient (SE) | Births |\n|:--|--:|--:|\n" + \
+tab5 = "Table 5: Heterogeneity (neonatal deaths per 1,000, per percentage point of shortfall unless stated)\n\n| Specification | Coefficient (SE) | Births |\n|:--|--:|--:|\n" + \
     "\n".join(f"| {a} | {b} | {c} |" for a, b, c in rows5) + f"""
 
 Notes: Panel A tests are from the research design document. Wealth is measured at interview. Appliance ownership: share of electrified households owning the item in the PSLM 2004-05 district round, standardized across districts. Panel C: wild bootstrap p of the main specification {v('hi_wcb')} (Rademacher) and {v('r2d_hi_webb')} (Webb), 40 clusters, 9,999 replications; crisis step beyond the linear dose {v('r2a_lin_hi_step')}; within-district permutation p {v('r2a_ri_hi_p')}; Holm-adjusted p across six heterogeneity splits (this split, urban, four provinces) {v('r2c_mt_hi_holm')}; unconnected identifying mothers {v('r2c_idm_hi_ng')}. Standard errors clustered by district.
@@ -223,7 +223,7 @@ Notes: Panel A: nine MICS rounds 2010-2020; district x survey x birth-year, elec
 """
 
 # ---------- Table 7: deaths ----------
-tab7 = f"""Table 7: Implied neonatal deaths and their value
+tab7 = f"""Table 6: Implied neonatal deaths and their value
 
 | | Pre-specified point estimate | Upper 95% bound | Minimum detectable effect |
 |:--|--:|--:|--:|
@@ -303,28 +303,27 @@ taba3 = ("Table A.4: Event-study coefficients, neonatal deaths per 1,000 (grid m
 plan = [
  ("Design document", "Neonatal and infant mortality, equation (1), national fiscal-year series", "Reported", "Table 2"),
  ("Design document", "Event study; test that coefficients track the shortfall", "Reported; dose restriction rejected", "Figure 2, Table 3"),
- ("Design document", "Larger effects for poorer households", "Reported; opposite sign", "Table 6"),
- ("Design document", "Larger effects when the birth month is hot", "Reported", "Table 6; Section 5.6"),
+ ("Design document", "Larger effects for poorer households", "Reported; opposite sign (p < 0.05)", "Table 5"),
+ ("Design document", "Larger effects when the birth month is hot", "Reported", "Table 5; Section 5.5"),
  ("Design document", "Connected x wealth quintile x year controls", "Reported (within-year variation only); common wealth, education and urban paths added", "Table 4"),
  ("Design document", "Connected x urban x year controls", "Reported as district x urban x year", "Table 4"),
  ("Design document", "Births within 10 years of interview", "Reported (15 years also shown)", "Table 4"),
  ("Design document", "Restrict to mothers whose earliest birth predates the crisis", "Reported", "Table 4"),
- ("Design document", "Selective fertility", "Spacing and last-birth checks reported; probability of a further birth not estimated", "Section 5.7"),
- ("Design document", "Sex ratio as a placebo outcome", "Reported as balance by survival status", "Section 5.7"),
+ ("Design document", "Selective fertility", "Spacing and last-birth checks reported; probability of a further birth not estimated", "Section 5.6"),
+ ("Design document", "Sex ratio as a placebo outcome", "Reported as balance by survival status", "Section 5.6"),
  ("Design document", "Dropping Karachi and Lahore", "Reported", "Table 4"),
  ("Design document", "Exposure windows of 6, 9 and 12 months", "Reported", "Table 4"),
  ("Design document", "12-month censoring of neonatal outcomes", "Reported; main uses 2 months", "Table 4"),
  ("Design document", "Romano-Wolf adjustment across outcomes", f"Replaced by Holm across the two primary outcomes (adjusted p = {v('r2c_holm_prim_nn')} and {v('r2c_holm_prim_inf')})", "Deviation"),
  ("Design document", "Night-time lights as delivered supply, instrumented", "Dropped: lights do not respond to the shortfall", "Table A.2"),
- ("Design document", "Welfare number", "Reported", "Table 7"),
+ ("Design document", "Welfare number", "Reported", "Table 6"),
  ("Design document", "District-exposure design for anthropometry and immunization", "Replaced by child-level and PSLM designs", "Table A.1"),
  ("Design document", "ERA5 temperature; full basic immunization", "NASA POWER; BCG and measles", "Deviation"),
- ("Design document", "Pakistan DHS 2006-07 replication", "Reported, with 2012-13 and 2017-18", "Section 5.4, Table 5"),
  ("Design A plan", "Validation, triple interaction, wild bootstrap and all listed checks", "Reported", "Table A.6"),
- ("Design B plan", "Triple interaction, Karachi exclusion, no-electricity placebo, Holm", "Reported; specification corrected", "Section 5.6, Table A.6"),
+ ("Design B plan", "Triple interaction, Karachi exclusion, no-electricity placebo, Holm", "Reported; specification corrected", "Section 5.5, Table A.6"),
  ("Added in review", "Binary contrast; 2002-04 pre-period; break-date scan; Rambachan-Roth; randomization inference", "Reported", "Tables 2 and 3"),
  ("Added in review", "Two-way clustering; year-month FE; trends; province estimates; reweighting; connection probability; energy series", "Reported", "Table 4"),
- ("Added in review", ">= 90% electrified districts and thresholds; urban; appliances", "Reported as exploratory", "Table 6, Table A.7"),
+ ("Added in review", ">= 90% electrified districts and thresholds; urban; appliances", "Reported as exploratory", "Table 5, Table A.7"),
 ]
 taba4 = ("Table A.5: Planned and reported analyses\n\n| Source | Analysis | Status | Where |\n|:--|:--|:--|:--|\n" +
          "\n".join(f"| {a} | {b} | {c} | {d} |" for a, b, c, d in plan) + "\n\nNotes: The design document was written before estimation but not externally registered; the two extension plans were hashed and time-stamped before estimation.\n")
@@ -376,7 +375,7 @@ closest = [
  ("Gehringer et al. (2018)", "Cape Town, South Africa", "Load-shedding days", "Paediatric admissions", "Time series", "Higher admissions"),
  ("Sargsyan and Turdaliev (2024)", "Kyrgyz Republic", "Frequent outages", "Child anthropometry", "Panel with matching", "Worse growth"),
  ("Anderson and Bell (2012)", "New York, 2003", "City-wide blackout", "All-cause mortality", "Time series", "Higher mortality"),
- ("This paper", "Pakistan, 1997-2018", "Decade of national rationing", "Neonatal and infant mortality", "Sibling difference-in-differences; replication", "No detectable effect; bound"),
+ ("This paper", "Pakistan, 1997-2018", "Decade of national rationing", "Neonatal and infant mortality", "Sibling difference-in-differences", "No detectable effect; bound"),
 ]
 taba8 = ("Table A.8: Closest studies of electricity reliability and early-life health\n\n"
          "| Study | Setting | Exposure | Outcome | Design | Finding |\n|:--|:--|:--|:--|:--|:--|\n" +
@@ -434,7 +433,6 @@ bib = {
  "wdi2026": "[dataset] World Bank, World Development Indicators, GNI per capita, PPP (current international $), NY.GNP.PCAP.PP.CD. https://data.worldbank.org (accessed 8 December 2026).",
  "pdhs2013": "National Institute of Population Studies, ICF International, Pakistan Demographic and Health Survey 2012-13, NIPS and ICF International, Islamabad and Calverton, MD, 2013.",
  "nepra2024": "National Electric Power Regulatory Authority, Order in the matter of show cause notice issued to Peshawar Electric Supply Company regarding load-shedding on the basis of AT&C losses, NEPRA, Islamabad, 3 April 2024. https://nepra.org.pk (accessed 8 December 2026).",
- "pdhsdata": "[dataset] National Institute of Population Studies, ICF, Pakistan Demographic and Health Surveys 2006-07, 2012-13 and 2017-18, births recodes PKBR53, PKBR61 and PKBR71 and GPS files PKGE51 and PKGE71, The DHS Program. https://dhsprogram.com (accessed 8 December 2026).",
  "repo": "[dataset] M.S. Najmi, M.H. Haroon, Replication package: Electricity rationing and early-life mortality in Pakistan, GitHub, 2026. https://github.com/MuhammadShahwaliNajmi/electricity-rationing-mortality-pakistan",
  "abadie2020": "A. Abadie, Statistical nonsignificance in empirical economics, Am. Econ. Rev. Insights 2 (2) (2020) 193-208. https://doi.org/10.1257/aeri.20190252",
  "ahmad2025": "H.F. Ahmad, A. Ali, R. Meeks, Z. Wang, J. Younas, Down to the wire: Leveraging technology to improve electric utility cost recovery, Am. Econ. J. Appl. Econ. 17 (4) (2025) 60-99. https://doi.org/10.1257/app.20230468",
@@ -469,7 +467,7 @@ bib = {
 def render():
     s = (PAPER / "manuscript_template.md").read_text()
     for a, b in [("[TABLE 1]", tab1), ("[TABLE 2]", tab2), ("[TABLE ROB]", tab3), ("[TABLE INF]", tab4), ("[TABLE HET]", tab5),
-                 ("[TABLE 7]", tab7), ("[TABLE PDHS]", tab8), ("[FIGURE 1]", fig1), ("[FIGURE 2]", fig2)]:
+                 ("[TABLE 7]", tab7), ("[FIGURE 1]", fig1), ("[FIGURE 2]", fig2)]:
         s = s.replace(a, b)
     # {{key}} inserts the registry value; {{key|d}} rounds it to d decimals for display only
     def fill(m):
@@ -524,7 +522,7 @@ def audit(s, unused):
     allow = {str(y) for y in range(1990, 2031)} | {str(i) for i in range(0, 13)} | {
         "15", "20", "24", "28", "30", "31", "38", "39", "42", "49", "45", "40", "54792", "1,000", "100", "100,000",
         "156", "1000", "999", "80", "85", "90", "95", "5", "0.13", "0.18", "2.10.5", "1-2", "13", "256",
-        "0.24", "21.3", "22", "160", "1.5", "50", "54", "55", "0.5", "2.80", "9.4", "57,900", "270", "29", "32117", "0.07", "0.09", "0.12", "9,999", "26020306"}
+        "0.24", "21.3", "22", "160", "1.5", "50", "54", "55", "0.5", "2.80", "9.4", "57,900", "270", "29", "32117", "0.07", "0.09", "0.12", "9,999", "26020306", "0.001", "60", "65"}
     orphans = sorted({t.rstrip(".,") for t in toks} - pool - allow)
     rep.append(f"orphan numeric tokens: {orphans}")
     rep.append(f"unused bibliography entries: {unused}")

@@ -83,8 +83,8 @@ def table_md(t, label):
 
 
 tables = {"[TABLE 1]": ("tab1", "t1"), "[TABLE 2]": ("tab2", "t2"), "[TABLE INF]": ("tab4", "t3"),
-          "[TABLE ROB]": ("tab3", "t4"), "[TABLE PDHS]": ("tab8", "t5"), "[TABLE HET]": ("tab5", "t6"),
-          "[TABLE 7]": ("tab7", "t7")}
+          "[TABLE ROB]": ("tab3", "t4"), "[TABLE HET]": ("tab5", "t5"),
+          "[TABLE 7]": ("tab7", "t6")}
 for ph, (var, lab) in tables.items():
     body = body.replace(ph, "\n" + table_md(ns[var], lab) + "\n")
 body = body.replace("[FIGURE 1]", r"""
