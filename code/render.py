@@ -365,10 +365,28 @@ taba6 = ("Table A.7: Estimates by pre-crisis electrification threshold (neonatal
          "\n".join(f"| {c}% | {v(f'r2d_thr{c}')} | {v(f'r2d_thr{c}_p')} |" for c in thr) +
          "\n\nNotes: Equation (1) estimated on districts at or above each threshold. Standard errors clustered by district.\n")
 
+
+# ---------- Table A.8: closest studies ----------
+closest = [
+ ("Burlando (2014a)", "Zanzibar, 2008", "Month-long blackout", "Birth weight", "Before-after by exposure intensity", "Lower birth weight"),
+ ("Burlando (2014b)", "Zanzibar, 2008", "Month-long blackout", "Births", "Village comparison", "More births nine months later"),
+ ("Chen et al. (2019)", "Gujarat, India", "Near-continuous village supply", "Vaccination, antenatal care", "Difference-in-differences", "Higher service use"),
+ ("Koroglu et al. (2019)", "Maharashtra, India", "Outage frequency and duration", "Institutional delivery", "Survey linked to utility outage data", "Lower service use"),
+ ("Apenteng et al. (2018)", "Ghana", "Outages at facilities", "In-facility mortality", "Facility panel", "Higher mortality"),
+ ("Gehringer et al. (2018)", "Cape Town, South Africa", "Load-shedding days", "Paediatric admissions", "Time series", "Higher admissions"),
+ ("Sargsyan and Turdaliev (2024)", "Kyrgyz Republic", "Frequent outages", "Child anthropometry", "Panel with matching", "Worse growth"),
+ ("Anderson and Bell (2012)", "New York, 2003", "City-wide blackout", "All-cause mortality", "Time series", "Higher mortality"),
+ ("This paper", "Pakistan, 1997-2018", "Decade of national rationing", "Neonatal and infant mortality", "Sibling difference-in-differences; replication", "No detectable effect; bound"),
+]
+taba8 = ("Table A.8: Closest studies of electricity reliability and early-life health\n\n"
+         "| Study | Setting | Exposure | Outcome | Design | Finding |\n|:--|:--|:--|:--|:--|:--|\n" +
+         "\n".join("| " + " | ".join(r) + " |" for r in closest) +
+         "\n\nNotes: Studies of supply interruptions and health identified in the literature search; full references in the reference list.\n")
+
 fig1 = "![Figure 1: Load shed at peak as a share of computed peak demand, NTDC system: fiscal-year annual peaks (black) and monthly series (grey), 1996-97 to 2023-24. Source: NTDC Power System Statistics 2024, Tables 1.9, 3.1 and 3.2.](../Data_v2/output/figures/fig1_shortfall.png){width=95%}"
-fig2 = ("![Figure 2a: Event study by birth year, neonatal mortality. Grid-connected minus not grid-connected births relative to 2004, the last year before the shortfall began to rise, with mother and district x birth-year fixed effects and 95% confidence intervals; dotted lines mark the 2005-07 transition.](../Data_v2/output/figures/eventstudy_yearly_nn1000.png){width=95%}\n\n"
-        "![Figure 2b: Binned event study, neonatal mortality, relative to 2003-05.](../Data_v2/output/figures/eventstudy_binned_nn1000.png){width=95%}\n\n"
-        "![Figure 2c: Binned event study, infant mortality, relative to 2003-05.](../Data_v2/output/figures/eventstudy_binned_inf1000.png){width=95%}")
+fig2 = ("![Figure 2a: Event study by birth year, neonatal mortality. Grid-connected minus not grid-connected births relative to 2004, the last year before the shortfall began to rise, with mother and district x birth-year fixed effects and 95% confidence intervals; dotted lines mark the 2005-07 transition.](../Data_v2/output/figures/eventstudy_yearly_nn1000_clean.png){width=95%}\n\n"
+        "![Figure 2b: Binned event study, neonatal mortality, relative to 2003-05.](../Data_v2/output/figures/eventstudy_binned_nn1000_clean.png){width=95%}\n\n"
+        "![Figure 2c: Binned event study, infant mortality, relative to 2003-05.](../Data_v2/output/figures/eventstudy_binned_inf1000_clean.png){width=95%}")
 
 bib = {
  "burgess2020": "R. Burgess, M. Greenstone, N. Ryan, A. Sudarshan, The consequences of treating electricity as a right, J. Econ. Perspect. 34 (1) (2020) 145-169. https://doi.org/10.1257/jep.34.1.145",
@@ -418,6 +436,33 @@ bib = {
  "nepra2024": "National Electric Power Regulatory Authority, Order in the matter of show cause notice issued to Peshawar Electric Supply Company regarding load-shedding on the basis of AT&C losses, NEPRA, Islamabad, 3 April 2024. https://nepra.org.pk (accessed 8 December 2026).",
  "pdhsdata": "[dataset] National Institute of Population Studies, ICF, Pakistan Demographic and Health Surveys 2006-07, 2012-13 and 2017-18, births recodes PKBR53, PKBR61 and PKBR71 and GPS files PKGE51 and PKGE71, The DHS Program. https://dhsprogram.com (accessed 8 December 2026).",
  "repo": "[dataset] M.S. Najmi, M.H. Haroon, Replication package: Electricity rationing and early-life mortality in Pakistan, GitHub, 2026. https://github.com/MuhammadShahwaliNajmi/electricity-rationing-mortality-pakistan",
+ "abadie2020": "A. Abadie, Statistical nonsignificance in empirical economics, Am. Econ. Rev. Insights 2 (2) (2020) 193-208. https://doi.org/10.1257/aeri.20190252",
+ "ahmad2025": "H.F. Ahmad, A. Ali, R. Meeks, Z. Wang, J. Younas, Down to the wire: Leveraging technology to improve electric utility cost recovery, Am. Econ. J. Appl. Econ. 17 (4) (2025) 60-99. https://doi.org/10.1257/app.20230468",
+ "bacon2019": "R. Bacon, Learning from power sector reform: The case of Pakistan, Policy Research Working Paper 8842, World Bank, Washington, DC, 2019. https://doi.org/10.1596/1813-9450-8842",
+ "baird2011": "S. Baird, J. Friedman, N. Schady, Aggregate income shocks and infant mortality in the developing world, Rev. Econ. Stat. 93 (3) (2011) 847-856. https://doi.org/10.1162/REST_a_00084",
+ "bhalotra2010": "S. Bhalotra, Fatal fluctuations? Cyclicality in infant mortality in India, J. Dev. Econ. 93 (1) (2010) 7-19. https://doi.org/10.1016/j.jdeveco.2009.03.006",
+ "burlando2014a": "A. Burlando, Transitory shocks and birth weights: Evidence from a blackout in Zanzibar, J. Dev. Econ. 108 (2014) 154-168. https://doi.org/10.1016/j.jdeveco.2014.01.012",
+ "burlando2014b": "A. Burlando, Power outages, power externalities, and baby booms, Demography 51 (4) (2014) 1477-1500. https://doi.org/10.1007/s13524-014-0316-7",
+ "casey2020": "J.A. Casey, M. Fukurai, D. Hernandez, S. Balsari, M.V. Kiang, Power outages and community health: A narrative review, Curr. Environ. Health Rep. 7 (4) (2020) 371-383. https://doi.org/10.1007/s40572-020-00295-0",
+ "irwin2020": "B.R. Irwin, K. Hoxha, K.A. Grepin, Conceptualising the effect of access to electricity on health in low- and middle-income countries: A systematic review, Glob. Public Health 15 (3) (2020) 452-473. https://doi.org/10.1080/17441692.2019.1695873",
+ "koroglu2019": "M. Koroglu, B.R. Irwin, K.A. Grepin, Effect of power outages on the use of maternal health services: Evidence from Maharashtra, India, BMJ Glob. Health 4 (3) (2019) e001372. https://doi.org/10.1136/bmjgh-2018-001372",
+ "apenteng2018": "B.A. Apenteng, S.T. Opoku, D. Ansong, E.A. Akowuah, E. Afriyie-Gyawu, The effect of power outages on in-facility mortality in healthcare facilities: Evidence from Ghana, Glob. Public Health 13 (5) (2018) 545-555. https://doi.org/10.1080/17441692.2016.1217031",
+ "gehringer2018": "C. Gehringer, H. Rode, M. Schomaker, The effect of electrical load shedding on pediatric hospital admissions in South Africa, Epidemiology 29 (6) (2018) 841-847. https://doi.org/10.1097/EDE.0000000000000905",
+ "sargsyan2024": "Y. Sargsyan, S. Turdaliev, Powering up child growth: The impact of electricity outages on children's anthropometric outcomes in the Kyrgyz Republic, East. Eur. Econ. 62 (4) (2024) 450-478. https://doi.org/10.1080/00128775.2023.2291382",
+ "kazmi2019": "H. Kazmi, F. Mehmood, Z. Tao, Z. Riaz, J. Driesen, Electricity load-shedding in Pakistan: Unintended consequences, opportunities and policy recommendations, Energy Policy 128 (2019) 411-417. https://doi.org/10.1016/j.enpol.2019.01.017",
+ "arshad2017": "N. Arshad, U. Ali, An analysis of the effects of residential uninterruptible power supply systems on Pakistan's power sector, Energy Sustain. Dev. 36 (2017) 16-21. https://doi.org/10.1016/j.esd.2016.09.004",
+ "jamil2023": "F. Jamil, T. Islam, Outage-induced power backup choice in Pakistan, Util. Policy 82 (2023) 101589. https://doi.org/10.1016/j.jup.2023.101589",
+ "pasha2013": "H.A. Pasha, W. Saleem, The impact and cost of power load shedding to domestic consumers, Pak. Dev. Rev. 52 (4) (2013) 355-373. https://doi.org/10.30541/v52i4ipp.355-373",
+ "schady2010": "N. Schady, M.-F. Smitz, Aggregate economic shocks and infant mortality: New evidence for middle-income countries, Econ. Lett. 108 (2) (2010) 145-148. https://doi.org/10.1016/j.econlet.2010.03.017",
+ "lewis2018": "J. Lewis, Infant health, women's fertility, and rural electrification in the United States, 1930-1960, J. Econ. Hist. 78 (1) (2018) 118-154. https://doi.org/10.1017/S0022050718000050",
+ "roth2023": "J. Roth, P.H.C. Sant'Anna, A. Bilinski, J. Poe, What's trending in difference-in-differences? A synthesis of the recent econometrics literature, J. Econom. 235 (2) (2023) 2218-2244. https://doi.org/10.1016/j.jeconom.2023.03.008",
+ "sharma2024": "S.P. Sharma, S. Desai, D. Barik, O.P. Sharma, Gone and forgotten? Predictors of birth history omissions in India, Demogr. Res. 50 (2024) 929-966. https://doi.org/10.4054/DemRes.2024.50.32",
+ "helleringer2020": "S. Helleringer, L. Liu, Y. Chu, A. Rodrigues, A.B. Fisker, Biases in survey estimates of neonatal mortality: Results from a validation study in urban areas of Guinea-Bissau, Demography 57 (5) (2020) 1705-1726. https://doi.org/10.1007/s13524-020-00911-6",
+ "lmw2020": "K. Lee, E. Miguel, C. Wolfram, Does household electrification supercharge economic development?, J. Econ. Perspect. 34 (1) (2020) 122-144. https://doi.org/10.1257/jep.34.1.122",
+ "khanna2024": "S. Khanna, K. Rowe, The long-run value of electricity reliability in India, Resour. Energy Econ. 77 (2024) 101425. https://doi.org/10.1016/j.reseneeco.2024.101425",
+ "dipoppa2024": "G. Dipoppa, S. Gulzar, Bureaucrat incentives reduce crop burning and child mortality in South Asia, Nature 634 (8036) (2024) 1125-1131. https://doi.org/10.1038/s41586-024-08046-z",
+ "samad2016": "H.A. Samad, F. Zhang, Benefits of electrification and the role of reliability: Evidence from India, Policy Research Working Paper 7889, World Bank, Washington, DC, 2016. https://doi.org/10.1596/1813-9450-7889",
+ "bhj2022": "K. Borusyak, P. Hull, X. Jaravel, Quasi-experimental shift-share research designs, Rev. Econ. Stud. 89 (1) (2022) 181-213. https://doi.org/10.1093/restud/rdab030",
  "miller2023": "D.L. Miller, N. Shenhav, M. Grosz, Selection into identification in fixed effects models, with application to Head Start, J. Hum. Resour. 58 (5) (2023) 1523-1566. https://doi.org/10.3368/jhr.58.5.0520-10930R1",
 }
 
@@ -454,7 +499,7 @@ def render():
         return "[" + ",".join(out) + "]"
     s = re.sub(r"\[(@[^\]]+)\]", cite, s)
     refs = "\n\n".join(f"[{i+1}] {bib[k]}" for i, k in enumerate(order))
-    s = s + "\n" + refs + "\n\n# Appendix A\n\n" + "\n".join([tab6, taba1, taba2, taba3, taba4, taba5, taba6])
+    s = s + "\n" + refs + "\n\n# Appendix A\n\n" + "\n".join([tab6, taba1, taba2, taba3, taba4, taba5, taba6, taba8])
     return s, sorted(set(bib) - set(order))
 
 def audit(s, unused):
